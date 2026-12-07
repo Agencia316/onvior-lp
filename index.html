@@ -1,0 +1,1440 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Onvior — Plataforma de treinamento corporativo e gestão do conhecimento</title>
+<meta name="description" content="Organize processos, integre funcionários, crie treinamentos e desenvolva equipes com a Onvior.">
+<meta name="keywords" content="plataforma de treinamento corporativo, LMS empresarial, universidade corporativa, onboarding de funcionários, gestão do conhecimento, desenvolvimento de pessoas">
+<!-- PRÉVIA: não indexar. Na publicação, trocar para content="index, follow" e definir a URL canônica. -->
+<meta name="robots" content="noindex, nofollow">
+<!-- <link rel="canonical" href="https://DOMINIO-PENDENTE/"> -->
+<!-- Open Graph: preencher quando domínio e imagem de compartilhamento estiverem definidos -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Onvior">
+<meta property="og:title" content="Onvior — Plataforma de treinamento corporativo e gestão do conhecimento">
+<meta property="og:description" content="Organize processos, integre funcionários, crie treinamentos e desenvolva equipes com a Onvior.">
+<meta property="og:url" content="https://DOMINIO-PENDENTE/">
+<meta property="og:image" content="https://DOMINIO-PENDENTE/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#102D29">
+<link rel="icon" type="image/png" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/icone-onvior-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+/* Layout: página de produto em faixas claras (Cloud/Branco) e escuras (Forest), contêiner 1160 px, grade de 12 colunas, cartões bento. */
+:root{
+  --forest:#102D29; --forest-2:#1A3F39; --growth:#B9F480; --cloud:#F4F6F2; --graphite:#202824;
+  --white:#FFFFFF; --muted:#576560; --line:#E0E6DF; --on-dark:#E4ECE6; --on-dark-muted:#A9BCB4;
+  --font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --r-card:24px; --r-lg:28px; --wrap:1160px;
+  --ease:cubic-bezier(.22,1,.36,1);
+  color-scheme:light;
+}
+html{box-sizing:border-box;scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--white);color:var(--graphite);font:400 1.0625rem/1.6 var(--font);overflow-x:hidden;font-feature-settings:"cv11","ss01"}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{margin:0;color:var(--forest);text-wrap:balance;font-weight:700}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--forest);outline-offset:3px;border-radius:8px}
+.dark :focus-visible{outline-color:var(--growth)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:16px;top:-60px;background:var(--forest);color:var(--white);padding:10px 16px;border-radius:999px;z-index:100;text-decoration:none}
+.skip:focus{top:12px}
+
+.wrap{max-width:calc(var(--wrap) + 2*max(20px,env(safe-area-inset-left,0px)));margin-inline:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.sec{padding-block:clamp(72px,10vw,136px)}
+.sec.tight{padding-block:clamp(56px,7vw,96px)}
+.bg-cloud{background:var(--cloud)}
+.dark{background:var(--forest);color:var(--on-dark)}
+.dark h2,.dark h3,.dark h4{color:var(--white)}
+.dark .lead,.dark .muted{color:var(--on-dark-muted)}
+
+.eyebrow{display:inline-block;font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+.dark .eyebrow{color:var(--growth)}
+.h2{font-size:clamp(2.2rem,5.2vw,4.25rem);line-height:1.04;letter-spacing:-.035em}
+.h3{font-size:clamp(1.35rem,2.2vw,1.75rem);line-height:1.15;letter-spacing:-.02em}
+.lead{font-size:clamp(1.0625rem,1.6vw,1.25rem);line-height:1.55;color:var(--muted);max-width:62ch;margin-top:20px}
+.muted{color:var(--muted)}
+.head{max-width:820px;margin-bottom:clamp(40px,5vw,64px)}
+.head.center{margin-inline:auto;text-align:center}
+.head.center .lead{margin-inline:auto}
+.note{font-size:.875rem;color:var(--muted);line-height:1.5}
+.dark .note{color:var(--on-dark-muted)}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:.75rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--cloud);color:var(--forest);border:1px solid var(--line)}
+.tag.live{background:#E9F8D9;border-color:#CDEBAA}
+.tag.soon{background:var(--white)}
+.tag.demo{background:transparent;border-style:dashed;color:var(--muted)}
+.dark .tag.demo{color:var(--on-dark-muted);border-color:rgba(255,255,255,.25)}
+
+/* Botões em cápsula */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font:600 1rem/1 var(--font);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .12s ease-out,background-color .2s,color .2s,border-color .2s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--forest);color:var(--white)}
+.btn-primary:hover{background:var(--forest-2)}
+.btn-ghost{background:transparent;color:var(--forest);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--forest)}
+.dark .btn-primary,.btn-growth{background:var(--growth);color:var(--forest)}
+.dark .btn-primary:hover,.btn-growth:hover{background:#CBF79E}
+.dark .btn-ghost{color:var(--white);border-color:rgba(255,255,255,.3)}
+.dark .btn-ghost:hover{border-color:var(--white)}
+.btn-sm{min-height:40px;padding:0 18px;font-size:.9375rem}
+.link{font-weight:600;color:var(--forest);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.link:hover{text-decoration:underline;text-underline-offset:4px}
+.dark .link{color:var(--growth)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+
+/* Cabeçalho */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.78);-webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid rgba(224,230,223,.7)}
+@media (prefers-reduced-transparency:reduce){.site-header{background:var(--white);backdrop-filter:none}}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-weight:800;font-size:1.5rem;letter-spacing:-.04em;color:var(--forest);text-decoration:none}
+.logo b{color:#5E9A23}
+.logo img{display:block;height:30px;width:auto}
+.dash-side .logo img{height:24px}
+.dark .logo{color:var(--white)}
+.dark .logo b{color:var(--growth)}
+.menu{display:flex;align-items:center;gap:28px}
+.menu a{text-decoration:none;font-size:.9375rem;font-weight:500;color:var(--graphite)}
+.menu a:hover{color:var(--forest);text-decoration:underline;text-underline-offset:6px}
+.nav-cta{display:flex;align-items:center;gap:12px}
+.menu-btn{display:none;width:44px;height:44px;border-radius:999px;border:1px solid var(--line);background:var(--white);cursor:pointer;align-items:center;justify-content:center}
+.menu-btn span{display:block;width:18px;height:2px;background:var(--forest);position:relative}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--forest)}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+@media (max-width:900px){
+  .menu-btn{display:inline-flex}
+  .menu{position:absolute;left:0;right:0;top:64px;flex-direction:column;align-items:stretch;gap:0;background:var(--white);border-bottom:1px solid var(--line);padding:8px max(20px,env(safe-area-inset-left,0px)) 20px;display:none}
+  .menu.open{display:flex}
+  .menu a{padding:14px 4px;border-bottom:1px solid var(--line);font-size:1.0625rem}
+  .nav-cta .btn{display:none}
+}
+
+/* Hero */
+.hero{padding-block:clamp(56px,8vw,112px) clamp(56px,7vw,96px);background:linear-gradient(180deg,var(--white) 0%,var(--cloud) 100%)}
+.hero-copy{max-width:980px;margin-inline:auto;text-align:center}
+.hero h1{font-size:clamp(3rem,8.4vw,6.25rem);line-height:.98;letter-spacing:-.05em;font-weight:800}
+.hero .lead{margin:28px auto 0;font-size:clamp(1.125rem,1.9vw,1.375rem);max-width:58ch}
+.hero .actions{justify-content:center}
+.hero-points{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:28px;font-size:.9375rem;color:var(--muted)}
+.hero-points li{display:flex;align-items:center;gap:8px}
+.hero-points li::before{content:"";width:6px;height:6px;border-radius:50%;background:#5E9A23}
+.hero-visual{margin-top:clamp(48px,6vw,80px)}
+
+/* Mockup do painel */
+.mock{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:0 30px 80px -30px rgba(16,45,41,.28),0 2px 6px rgba(16,45,41,.05);overflow:hidden}
+.mock-bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--cloud)}
+.mock-bar i{width:10px;height:10px;border-radius:50%;background:var(--line);display:block}
+.mock-bar .addr{margin-left:12px;flex:1;max-width:320px;height:26px;border-radius:999px;background:var(--white);border:1px solid var(--line);font-size:.75rem;color:var(--muted);display:flex;align-items:center;padding:0 12px;overflow:hidden;white-space:nowrap}
+.mock-demo{margin-left:auto;font-size:.6875rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.dash{display:grid;grid-template-columns:200px 1fr;min-height:420px}
+.dash-side{background:var(--forest);color:var(--on-dark);padding:20px 14px;display:flex;flex-direction:column;gap:4px;font-size:.875rem}
+.dash-side .logo{font-size:1.25rem;margin:0 8px 18px;color:var(--white)}
+.dash-side span{padding:9px 10px;border-radius:10px;color:var(--on-dark-muted)}
+.dash-side span.on{background:rgba(185,244,128,.14);color:var(--growth);font-weight:600}
+.dash-main{padding:24px;display:flex;flex-direction:column;gap:18px;min-width:0}
+.dash-title{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.dash-title strong{font-size:1.125rem;color:var(--forest)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.kpi{border:1px solid var(--line);border-radius:16px;padding:14px}
+.kpi b{display:block;font-size:clamp(1.25rem,2.4vw,1.75rem);letter-spacing:-.03em;color:var(--forest);font-variant-numeric:tabular-nums}
+.kpi small{font-size:.75rem;color:var(--muted)}
+.tracks{border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:14px}
+.track{display:grid;grid-template-columns:120px 1fr 44px;align-items:center;gap:12px;font-size:.875rem}
+.track em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;font-weight:600;color:var(--forest)}
+.bar{height:8px;border-radius:999px;background:var(--cloud);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:999px;background:var(--forest)}
+.bar i.g{background:#7DBE3C}
+@media (max-width:760px){
+  .dash{grid-template-columns:1fr}
+  .dash-side{flex-direction:row;overflow:hidden;padding:12px;gap:6px}
+  .dash-side .logo{display:none}
+  .dash-side span:nth-child(n+5){display:none}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .track{grid-template-columns:96px 1fr 40px}
+}
+
+/* Grades */
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--r-card);padding:clamp(22px,3vw,32px);min-width:0}
+.bg-cloud .card{border-color:transparent}
+.card h3{font-size:1.1875rem;letter-spacing:-.015em;margin-bottom:8px}
+.card p{color:var(--muted);font-size:1rem}
+.dark .card{background:var(--forest-2);border-color:rgba(255,255,255,.08)}
+.dark .card p{color:var(--on-dark-muted)}
+.ico{width:40px;height:40px;border-radius:12px;background:var(--cloud);display:flex;align-items:center;justify-content:center;margin-bottom:18px;color:var(--forest)}
+.bg-cloud .ico{background:var(--white)}
+.dark .ico{background:rgba(185,244,128,.12);color:var(--growth)}
+.ico svg{width:22px;height:22px}
+
+/* Significado ON + VI + OR */
+.brand-stage{display:flex;flex-direction:column;align-items:center;gap:28px}
+.word{display:flex;justify-content:center;gap:0;transition:gap .9s var(--ease);font-weight:800;letter-spacing:-.06em;font-size:clamp(3.5rem,14vw,10rem);line-height:1;color:var(--white)}
+.word .seg{position:relative;display:flex;flex-direction:column;align-items:center;padding-bottom:0;transition:padding .9s var(--ease)}
+.word .seg .t{display:block}
+.word .seg:nth-child(2) .t{color:var(--growth)}
+.word .seg .lab{position:absolute;top:100%;margin-top:16px;font-size:clamp(.6875rem,1.2vw,.875rem);font-weight:700;letter-spacing:.16em;color:var(--growth);opacity:0;transform:translateY(-6px);transition:opacity .5s ease .35s,transform .5s var(--ease) .35s;white-space:nowrap}
+.word .seg .ln{position:absolute;top:100%;left:50%;width:1px;height:0;margin-top:44px;background:linear-gradient(var(--growth),rgba(185,244,128,0));transition:height .6s var(--ease) .5s}
+.word.is-split{gap:clamp(18px,6vw,80px)}
+.word.is-split .lab{opacity:1;transform:none}
+.word.is-split .ln{height:clamp(28px,5vw,56px)}
+.evo{margin-top:clamp(84px,10vw,124px);font-size:.8125rem;letter-spacing:.2em;font-weight:700;color:var(--on-dark-muted);text-transform:uppercase;border-top:1px solid rgba(255,255,255,.18);padding-top:14px;text-align:center;width:min(640px,100%)}
+.toggle{margin-top:8px}
+.parts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(48px,6vw,72px)}
+.part .k{font-size:2.25rem;font-weight:800;letter-spacing:-.04em;color:var(--white)}
+.part .k span{color:var(--growth)}
+.part .a{font-size:.8125rem;font-weight:700;letter-spacing:.14em;color:var(--growth);text-transform:uppercase;margin:6px 0 12px}
+.part ul{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px}
+.part li{font-size:.8125rem;padding:4px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.16);color:var(--on-dark)}
+@media (max-width:760px){.parts{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+  .word,.word .seg,.word .lab,.word .ln{transition:none!important}
+}
+
+/* Bento de módulos */
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+.mod{grid-column:span 6;border-radius:var(--r-lg);padding:clamp(24px,3.4vw,40px);background:var(--cloud);display:flex;flex-direction:column;gap:14px;min-width:0;scroll-margin-top:84px}
+.mod.s7{grid-column:span 7}.mod.s5{grid-column:span 5}.mod.s12{grid-column:span 12}
+.mod.dark{background:var(--forest)}
+.mod .name{font-size:.8125rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.mod.dark .name{color:var(--growth)}
+.mod h3{font-size:clamp(1.5rem,2.6vw,2.125rem);letter-spacing:-.03em;line-height:1.1}
+.mod > p{color:var(--muted);max-width:52ch}
+.mod.dark > p{color:var(--on-dark-muted)}
+.checks{display:flex;flex-direction:column;gap:9px;margin-top:4px}
+.checks li{display:flex;gap:10px;font-size:.96875rem;line-height:1.45}
+.checks li::before{content:"";flex:0 0 18px;height:18px;margin-top:2px;border-radius:50%;background:var(--forest) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B9F480' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
+.dark .checks li::before{background-color:var(--growth);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23102D29' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E")}
+.mini{margin-top:auto;background:var(--white);border:1px solid var(--line);border-radius:18px;padding:16px;font-size:.875rem}
+.mod.dark .mini{background:var(--forest-2);border-color:rgba(255,255,255,.08);color:var(--on-dark)}
+.doc-row{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.doc-row:last-child{border-bottom:0}
+.doc-row small{color:var(--muted);white-space:nowrap}
+.pill{font-size:.6875rem;font-weight:700;padding:3px 8px;border-radius:999px;background:#E9F8D9;color:var(--forest);white-space:nowrap}
+.pill.warn{background:#FFF1D6;color:#7A4B00}
+@media (max-width:900px){.mod,.mod.s7,.mod.s5{grid-column:span 12}}
+
+/* Fluxos em etapas */
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;counter-reset:s}
+.steps.six{grid-template-columns:repeat(6,minmax(0,1fr))}
+.step{border-top:2px solid var(--forest);padding-top:16px;counter-increment:s}
+.step::before{content:counter(s,decimal-leading-zero);display:block;font-size:.8125rem;font-weight:700;color:var(--muted);margin-bottom:10px;font-variant-numeric:tabular-nums}
+.step h3{font-size:1.125rem;margin-bottom:6px}
+.step p{font-size:.9375rem;color:var(--muted)}
+.dark .step{border-top-color:var(--growth)}
+.dark .step p{color:var(--on-dark-muted)}
+@media (max-width:900px){.steps,.steps.six{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}}
+@media (max-width:480px){.steps,.steps.six{grid-template-columns:1fr}}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+@media (max-width:900px){.split{grid-template-columns:1fr}}
+
+/* Mockup de treinamento */
+.player{aspect-ratio:16/9;max-width:100%;border-radius:16px;background:linear-gradient(135deg,#173B36,#0B201D);position:relative;display:flex;align-items:center;justify-content:center}
+.player .play{width:58px;height:58px;border-radius:50%;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center}
+.player .prog{position:absolute;left:16px;right:16px;bottom:14px;height:5px;border-radius:999px;background:rgba(255,255,255,.18)}
+.player .prog i{display:block;height:100%;width:100%;border-radius:999px;background:var(--growth)}
+.result{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.result div{border:1px solid var(--line);border-radius:14px;padding:12px}
+.result b{display:block;font-size:1.375rem;color:var(--forest);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.result small{font-size:.75rem;color:var(--muted)}
+.cert{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;padding:12px 14px;border-radius:14px;background:#E9F8D9;color:var(--forest);font-weight:600;font-size:.9375rem}
+
+/* Chat de IA */
+.chat{display:flex;flex-direction:column;gap:12px}
+.msg{max-width:88%;padding:14px 16px;border-radius:18px;font-size:.96875rem;line-height:1.5}
+.msg.me{align-self:flex-end;background:var(--growth);color:var(--forest);border-bottom-right-radius:6px}
+.msg.ai{background:var(--forest-2);color:var(--on-dark);border:1px solid rgba(255,255,255,.08);border-bottom-left-radius:6px}
+.msg.ai small{display:block;margin-top:8px;color:var(--on-dark-muted);font-size:.8125rem}
+.providers{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.providers span{font-size:.8125rem;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.2);color:var(--on-dark)}
+
+/* Desenvolvimento */
+.dev-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.dev-grid .card{grid-column:span 2;display:flex;flex-direction:column;gap:8px}
+.dev-grid .card.wide{grid-column:span 3}
+@media (max-width:900px){.dev-grid .card,.dev-grid .card.wide{grid-column:span 3}}
+@media (max-width:600px){.dev-grid .card,.dev-grid .card.wide{grid-column:span 6}}
+.watch{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.watch li{display:flex;justify-content:space-between;gap:10px;font-size:.875rem;padding:8px 10px;border-radius:10px;background:var(--cloud)}
+.rules{margin-top:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.rules p{font-size:.9375rem;color:var(--muted);padding-left:16px;border-left:2px solid var(--line)}
+@media (max-width:600px){.rules{grid-template-columns:1fr}}
+
+/* Segmentos */
+.segs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r-card);overflow:hidden}
+.segs div{background:var(--white);padding:24px}
+.segs h3{font-size:1.0625rem;margin-bottom:4px}
+.segs p{font-size:.9375rem;color:var(--muted)}
+@media (max-width:760px){.segs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.segs{grid-template-columns:1fr}}
+
+/* Abas */
+.tabs{display:flex;flex-wrap:wrap;gap:6px;padding:6px;background:var(--white);border:1px solid var(--line);border-radius:999px;width:max-content;max-width:100%;margin-bottom:28px}
+.tabs button{min-height:44px;padding:0 20px;border-radius:999px;border:0;background:transparent;font:600 .9375rem var(--font);color:var(--muted);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--forest);color:var(--white)}
+@media (max-width:520px){.tabs{border-radius:20px;width:100%}.tabs button{flex:1 1 40%}}
+.panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start;background:var(--white);border-radius:var(--r-lg);padding:clamp(24px,4vw,48px)}
+.panel h3{font-size:clamp(1.5rem,3vw,2.25rem);letter-spacing:-.03em;line-height:1.1}
+@media (max-width:760px){.panel{grid-template-columns:1fr}}
+
+/* Ambientes */
+.envs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.env{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--white)}
+.env .top{background:var(--forest);color:var(--white);padding:14px;font-weight:700;font-size:.9375rem}
+.env .top small{display:block;font-weight:500;color:var(--on-dark-muted);font-size:.75rem;margin-top:2px;overflow-wrap:anywhere}
+.env .body{padding:14px;display:flex;flex-direction:column;gap:8px;font-size:.8125rem;color:var(--muted)}
+@media (max-width:900px){.envs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Celular */
+.phone{width:min(300px,100%);margin-inline:auto;aspect-ratio:9/18.5;border-radius:44px;background:var(--forest);padding:12px;box-shadow:0 30px 70px -30px rgba(16,45,41,.45)}
+.phone .scr{height:100%;border-radius:34px;background:var(--cloud);padding:34px 16px 16px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.phone .hi{font-weight:700;color:var(--forest);font-size:1.125rem;letter-spacing:-.02em}
+.phone .tile{background:var(--white);border-radius:16px;padding:14px;font-size:.8125rem}
+.phone .tile b{display:flex;justify-content:space-between;color:var(--forest);margin-bottom:8px}
+
+/* Planos */
+.billing{display:inline-flex;flex-wrap:wrap;gap:4px;padding:5px;border-radius:999px;background:var(--white);border:1px solid var(--line);margin:0;min-inline-size:0}
+.billing legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+.billing label{position:relative;display:inline-flex;align-items:center;min-height:42px;padding:0 18px;border-radius:999px;font-weight:600;font-size:.9375rem;color:var(--muted);cursor:pointer}
+.billing input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0}
+.billing label:has(input:checked){background:var(--forest);color:var(--white)}
+.billing label:has(input:focus-visible){outline:3px solid var(--forest);outline-offset:2px}
+@media (max-width:560px){.billing{border-radius:20px;width:100%}.billing label{flex:1 1 100%;justify-content:center}}
+.sim-note{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:.875rem;color:var(--muted);max-width:720px}
+.sim-note strong{color:var(--forest)}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px;align-items:stretch}
+.plan{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:16px;min-width:0}
+.plan.feat{border:2px solid var(--forest)}
+.plan.ent{background:var(--forest);color:var(--on-dark);border-color:var(--forest)}
+.plan.ent h3{color:var(--white)}
+.plan h3{font-size:1.75rem;letter-spacing:-.03em}
+.plan .desc{color:var(--muted);font-size:.96875rem}
+.plan.ent .desc{color:var(--on-dark-muted)}
+.price{font-size:clamp(2rem,3.4vw,2.625rem);font-weight:800;letter-spacing:-.04em;color:var(--forest);font-variant-numeric:tabular-nums;line-height:1.05}
+.price small{font-size:1rem;font-weight:600;letter-spacing:0;color:var(--muted)}
+.plan.ent .price{color:var(--growth)}
+.price-sub{font-size:.875rem;color:var(--muted);min-height:1.5em}
+.cap{display:flex;gap:8px;flex-wrap:wrap}
+.cap span{font-size:.8125rem;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--cloud);color:var(--forest)}
+.plan.ent .cap span{background:rgba(255,255,255,.08);color:var(--on-dark)}
+.plan .checks{flex:1}
+.plan.ent .checks li::before{background-color:var(--growth);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23102D29' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E")}
+.badge{align-self:flex-start;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--growth);color:var(--forest)}
+@media (max-width:960px){.plans{grid-template-columns:1fr;max-width:560px;margin-inline:auto}}
+
+/* Tabela comparativa */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r-card);background:var(--white);margin-top:48px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.9375rem}
+caption{text-align:left;padding:20px 20px 4px;font-weight:700;color:var(--forest);font-size:1.125rem}
+th,td{padding:14px 20px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle}
+th:first-child,td:first-child{text-align:left}
+thead th{font-size:.875rem;color:var(--forest);background:var(--cloud)}
+tbody th{font-weight:500;color:var(--graphite)}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+.yes{color:#3D7A12;font-weight:700}
+.no{color:#9AA7A1}
+
+/* Calculadora */
+.calc{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px}
+@media (max-width:900px){.calc{grid-template-columns:1fr}}
+.field{display:flex;flex-direction:column;gap:8px}
+.field label,.field .lbl{font-weight:600;font-size:.9375rem;color:var(--forest)}
+.field small{color:var(--muted);font-size:.8125rem}
+input[type=number],input[type=text],input[type=email],input[type=tel],select{width:100%;min-height:48px;padding:0 14px;border-radius:14px;border:1px solid #C9D3CC;background:var(--white);font:500 1rem var(--font);color:var(--graphite)}
+input:focus-visible,select:focus-visible{outline:3px solid var(--forest);outline-offset:1px;border-color:var(--forest)}
+input[aria-invalid="true"]{border-color:#B3261E}
+.calc-in{display:flex;flex-direction:column;gap:20px}
+.chk{display:flex;gap:12px;align-items:flex-start;font-size:.9375rem;cursor:pointer}
+.chk input{width:20px;height:20px;margin-top:2px;accent-color:var(--forest);flex:0 0 auto}
+.calc-out{border-radius:var(--r-card);background:var(--forest);color:var(--on-dark);padding:clamp(24px,3.4vw,40px);display:flex;flex-direction:column;gap:20px}
+.calc-out h3{color:var(--white);font-size:clamp(1.75rem,3vw,2.5rem);letter-spacing:-.03em}
+.calc-out .why{color:var(--on-dark-muted);font-size:.96875rem}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.figs div{border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:14px}
+.figs b{display:block;font-size:1.375rem;color:var(--white);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.figs small{color:var(--on-dark-muted);font-size:.8125rem}
+@media (max-width:420px){.figs{grid-template-columns:1fr}}
+.err{color:#B3261E;font-size:.875rem;font-weight:600}
+
+/* Enterprise */
+.ent-map{width:100%;height:auto}
+.ent-map text{font-family:var(--font)}
+
+/* Demonstração */
+.demo-box{aspect-ratio:16/9;max-width:100%;border-radius:var(--r-lg);background:radial-gradient(120% 120% at 20% 10%,#1F4A43 0%,var(--forest) 60%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:24px;color:var(--on-dark)}
+.demo-box p{max-width:46ch;color:var(--on-dark-muted);font-size:.96875rem}
+.demo-box .play{width:72px;height:72px;border-radius:50%;background:rgba(185,244,128,.16);display:flex;align-items:center;justify-content:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chips span{font-size:.8125rem;padding:6px 12px;border-radius:999px;background:var(--white);border:1px solid var(--line);color:var(--forest)}
+
+/* FAQ */
+.faq{max-width:860px;margin-inline:auto;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:22px 4px;font-weight:600;font-size:1.0625rem;color:var(--forest)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:0 0 12px;height:12px;border-right:2px solid var(--forest);border-bottom:2px solid var(--forest);transform:rotate(45deg) translate(-3px,-3px);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(-135deg)}
+.faq details p{padding:0 4px 22px;color:var(--muted);max-width:70ch}
+
+/* Manifesto */
+.manifesto{text-align:center}
+.manifesto .big{font-size:clamp(2.25rem,6vw,5rem);line-height:1.02;letter-spacing:-.045em;font-weight:800;color:var(--white);max-width:16ch;margin-inline:auto}
+.manifesto .big em{font-style:normal;color:var(--growth)}
+.manifesto p.lead{margin-inline:auto}
+.manifesto .sign{margin-top:36px;font-weight:700;color:var(--white);font-size:1.125rem}
+
+/* Formulário */
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.form-grid .full{grid-column:1/-1}
+@media (max-width:640px){.form-grid{grid-template-columns:1fr}}
+.form-card{background:var(--white);border-radius:var(--r-lg);padding:clamp(24px,4vw,48px);border:1px solid var(--line)}
+.req{font-weight:500;color:var(--muted);font-size:.8125rem}
+.form-status{margin-top:18px;padding:16px;border-radius:16px;font-size:.96875rem;display:none}
+.form-status.ok{display:block;background:#E9F8D9;color:var(--forest)}
+.form-status.bad{display:block;background:#FDECEA;color:#8C1D18}
+.privacy{font-size:.875rem;color:var(--muted)}
+
+/* Rodapé */
+.footer{background:var(--forest);color:var(--on-dark-muted);padding-block:64px 40px;font-size:.9375rem}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}
+.footer h4{color:var(--white);font-size:.875rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:14px}
+.footer li{margin-bottom:10px}
+.footer a{text-decoration:none;color:var(--on-dark)}
+.footer a:hover{color:var(--growth);text-decoration:underline}
+.foot-bottom{margin-top:48px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.8125rem}
+@media (max-width:760px){.foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.foot-grid > div:first-child{grid-column:1/-1}}
+
+/* Aviso de pendência */
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:80;background:var(--graphite);color:var(--white);padding:14px 18px;border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.25);display:flex;gap:14px;align-items:center;max-width:calc(100% - 32px);font-size:.9375rem}
+.toast button{background:transparent;border:1px solid rgba(255,255,255,.3);color:var(--white);border-radius:999px;min-height:36px;padding:0 14px;font:600 .875rem var(--font);cursor:pointer}
+
+/* Entrada sutil (só quando há movimento permitido; conteúdo já visível em repouso) */
+@media (prefers-reduced-motion:no-preference){
+  .js .rise{transform:translateY(16px);transition:transform .8s var(--ease)}
+  .js .rise.in{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#inicio" aria-label="Onvior, ir para o início"><img src="assets/logo-onvior.png" alt="Onvior" width="144" height="30"></a>
+    <nav aria-label="Principal">
+      <div class="menu" id="menu">
+        <a href="#plataforma">Plataforma</a>
+        <a href="#solucoes">Soluções</a>
+        <a href="#planos">Planos</a>
+        <a href="#significado-onvior">Sobre</a>
+        <!-- URL TEMPORÁRIA de login (Easypanel). Trocar pelo domínio oficial antes de publicar. -->
+        <a href="https://onvior-app.wxxeb9.easypanel.host/" rel="noopener">Entrar</a>
+      </div>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary btn-sm" href="#contato" data-cta="demo">Agendar demonstração</a>
+      <button class="menu-btn" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- 1. HERO -->
+<section class="hero" id="inicio" aria-labelledby="h-hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="eyebrow">People &amp; Knowledge</span>
+      <h1 id="h-hero">Sua empresa cresce quando suas pessoas evoluem.</h1>
+      <p class="lead">Centralize o conhecimento, integre novos colaboradores, estruture treinamentos e acompanhe o desenvolvimento das equipes. Tudo em uma plataforma.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#contato" data-cta="demo">Agendar demonstração</a>
+        <a class="btn btn-ghost" href="#plataforma">Conhecer a plataforma</a>
+      </div>
+      <ul class="hero-points">
+        <li>Ambiente próprio da sua empresa</li>
+        <li>IA nos planos Professional e Enterprise</li>
+        <li>Acesso pelo navegador</li>
+      </ul>
+    </div>
+    <div class="hero-visual rise">
+      <div class="mock" role="img" aria-label="Painel demonstrativo da Onvior com dados fictícios: 128 colaboradores, 92% de conclusão, 24 treinamentos e 89% de aprovação; trilhas Integração 94%, Atendimento 76% e Procedimentos 85%.">
+        <div class="mock-bar" aria-hidden="true"><i></i><i></i><i></i><span class="addr">/c/empresa-exemplo</span><span class="mock-demo">Dados ilustrativos</span></div>
+        <div class="dash" aria-hidden="true">
+          <div class="dash-side">
+            <span class="logo"><img src="assets/logo-onvior-claro.png" alt="Onvior" width="120" height="25"></span>
+            <span class="on">Painel</span><span>Documentos</span><span>Treinamentos</span><span>Pessoas</span><span>Desenvolvimento</span><span>Assistente</span><span>Relatórios</span>
+          </div>
+          <div class="dash-main">
+            <div class="dash-title"><strong>Visão geral da capacitação</strong><span class="note">Empresa Exemplo · últimos 30 dias</span></div>
+            <div class="kpis">
+              <div class="kpi"><b>128</b><small>colaboradores</small></div>
+              <div class="kpi"><b>92%</b><small>de conclusão</small></div>
+              <div class="kpi"><b>24</b><small>treinamentos</small></div>
+              <div class="kpi"><b>89%</b><small>de aprovação</small></div>
+            </div>
+            <div class="tracks">
+              <div class="track"><span>Integração</span><div class="bar"><i class="g" style="width:94%"></i></div><em>94%</em></div>
+              <div class="track"><span>Atendimento</span><div class="bar"><i style="width:76%"></i></div><em>76%</em></div>
+              <div class="track"><span>Procedimentos</span><div class="bar"><i class="g" style="width:85%"></i></div><em>85%</em></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="note" style="text-align:center;margin-top:14px">Interface e números ilustrativos. Não representam resultados de clientes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2. DESAFIOS -->
+<section class="sec" id="desafios" aria-labelledby="h-desafios">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">O problema</span>
+      <h2 class="h2" id="h-desafios">O conhecimento não pode depender da memória das pessoas.</h2>
+      <p class="lead">Quando informações e treinamentos não estão organizados, cada colaborador aprende de um jeito diferente.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><h3>Orientações repetitivas</h3><p>Gestores respondem às mesmas perguntas todos os dias.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M17 11l2 2 3-4"/></svg></div><h3>Integração desorganizada</h3><p>Novos funcionários aprendem de formas diferentes.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="15" width="7" height="5" rx="1.5"/><rect x="14" y="15" width="7" height="5" rx="1.5"/></svg></div><h3>Conhecimento espalhado</h3><p>Manuais e procedimentos ficam em ferramentas desconectadas.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Treinamentos sem acompanhamento</h3><p>É difícil saber quem concluiu e quem precisa de reforço.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-8 8"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg></div><h3>Perda de conhecimento</h3><p>Informações importantes saem da empresa junto com as pessoas.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-6"/><path d="M21 20H3"/></svg></div><h3>Falta de indicadores</h3><p>Gestores têm dificuldade para ver onde a equipe precisa de capacitação.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 3. SIGNIFICADO ONVIOR -->
+<section class="sec dark" id="significado-onvior" aria-labelledby="h-sig">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">Sobre a marca</span>
+      <h2 class="h2" id="h-sig">Mais do que um nome. Uma direção.</h2>
+      <p class="lead">Conhecimento em movimento. Pessoas com direção. Empresas com estrutura para evoluir.</p>
+    </div>
+    <div class="brand-stage">
+      <div class="word" id="brand-word" aria-hidden="true">
+        <span class="seg"><span class="t">ON</span><span class="lab">ATIVA</span><span class="ln"></span></span>
+        <span class="seg"><span class="t">VI</span><span class="lab">CONDUZ</span><span class="ln"></span></span>
+        <span class="seg"><span class="t">OR</span><span class="lab">ORGANIZA</span><span class="ln"></span></span>
+      </div>
+      <p class="sr-only">ONVIOR se lê em três partes: ON ativa, VI conduz, OR organiza. Juntas, levam à evolução corporativa.</p>
+      <div class="evo" aria-hidden="true">Evolução corporativa</div>
+      <button class="btn btn-ghost btn-sm toggle" id="brand-toggle" type="button" aria-controls="brand-word" aria-pressed="false">Desmontar a marca</button>
+    </div>
+    <div class="parts">
+      <article class="card part"><div class="k">ON</div><div class="a">Ativa</div><p>Conecta pessoas, conhecimento e tecnologia.</p><ul><li>Conexão</li><li>Tecnologia</li><li>Conhecimento</li></ul></article>
+      <article class="card part"><div class="k"><span>VI</span></div><div class="a">Conduz</div><p>Inspirado em via: a jornada de aprendizagem e evolução.</p><ul><li>Caminho</li><li>Aprendizagem</li><li>Evolução</li></ul></article>
+      <article class="card part"><div class="k">OR</div><div class="a">Organiza</div><p>Orientação e estrutura para transformar aprendizado em resultados.</p><ul><li>Orientação</li><li>Estrutura</li><li>Resultados</li></ul></article>
+    </div>
+    <p class="lead" style="text-align:center;margin:48px auto 0;color:var(--white);font-weight:600">O caminho inteligente para transformar conhecimento em desenvolvimento.</p>
+    <p class="note" style="text-align:center;margin-top:10px">ON + VI + OR preserva a grafia ONVIOR. É uma leitura conceitual da marca, não uma etimologia.</p>
+  </div>
+</section>
+
+<!-- 4. PLATAFORMA / MÓDULOS -->
+<section class="sec" id="plataforma" aria-labelledby="h-plat">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Plataforma</span>
+      <h2 class="h2" id="h-plat">Uma plataforma. Todo o conhecimento da sua empresa.</h2>
+      <p class="lead">Cinco módulos conectam documentos, aprendizagem, pessoas, inteligência artificial e indicadores.</p>
+    </div>
+    <div class="bento">
+      <article class="mod s7" id="knowledge" data-module="knowledge">
+        <span class="name">Onvior Knowledge · Gestão do conhecimento</span>
+        <h3>O conhecimento da sua empresa, finalmente organizado.</h3>
+        <p>Centralize documentos, normas, manuais e procedimentos. Mantenha tudo atualizado e acessível às pessoas certas.</p>
+        <ul class="checks">
+          <li>Busca, categorias, etiquetas e histórico de versões</li>
+          <li>Leitura obrigatória com confirmação de ciência</li>
+          <li>Comentários e modelos prontos de documentos</li>
+          <li>Importação de Word e PDF, com vídeos dentro do documento</li>
+          <li>Acesso aberto ou restrito por unidade, setor, cargo ou pessoa</li>
+        </ul>
+        <div class="mini" aria-label="Exemplo ilustrativo de lista de documentos">
+          <div class="doc-row"><span>Manual de atendimento</span><span class="pill">v4 · lido</span></div>
+          <div class="doc-row"><span>Política de segurança no trabalho</span><span class="pill warn">leitura pendente</span></div>
+          <div class="doc-row"><span>Procedimento de abertura de loja</span><small>atualizado há 2 dias</small></div>
+        </div>
+      </article>
+      <article class="mod s5" id="academy" data-module="academy">
+        <span class="name">Onvior Academy · Universidade corporativa</span>
+        <h3>Transforme conhecimento em competência.</h3>
+        <p>Monte treinamentos por público, com vídeo, leitura, prova e certificado.</p>
+        <ul class="checks">
+          <li>Etapas de vídeo (YouTube ou arquivo .mp4) e de leitura</li>
+          <li>Percentual assistido medido e velocidade máxima por treinamento</li>
+          <li>Prova com nota de corte e retreinamento</li>
+          <li>Certificado, prazo e relatório em planilha</li>
+        </ul>
+      </article>
+      <article class="mod s5" id="people" data-module="people">
+        <span class="name">Onvior People · Gestão de pessoas</span>
+        <h3>Acompanhe a jornada de cada colaborador.</h3>
+        <p>Organize a estrutura da empresa e a capacitação de cada pessoa, desde a chegada.</p>
+        <ul class="checks">
+          <li>Cadastro com matrícula, admissão, desligamento e histórico</li>
+          <li>Unidades, setores, cargos e quem lidera quem</li>
+          <li>Entrada por e-mail e senha ou por matrícula e PIN</li>
+          <li>Acompanhamento individual de aprendizagem</li>
+        </ul>
+      </article>
+      <article class="mod s7 dark" id="intelligence" data-module="intelligence">
+        <span class="name">Onvior Intelligence · Inteligência artificial</span>
+        <h3>O conhecimento da empresa a uma pergunta de distância.</h3>
+        <p>Consulte os documentos autorizados e acelere a criação de materiais e provas. Disponível nos planos Professional e Enterprise.</p>
+        <ul class="checks">
+          <li>Assistente que responde com base nos documentos</li>
+          <li>Rascunhos de documentos para revisar e publicar</li>
+          <li>Perguntas de prova a partir de texto, documento ou vídeo</li>
+          <li>OpenAI, Anthropic ou Google Gemini, com limites de uso</li>
+        </ul>
+      </article>
+      <article class="mod s12" id="insights" data-module="insights">
+        <div class="split" style="align-items:start">
+          <div style="display:flex;flex-direction:column;gap:14px">
+            <span class="name">Onvior Insights · Indicadores</span>
+            <h3>Mais informação para desenvolver melhores equipes.</h3>
+            <p class="muted">Acompanhe a aprendizagem, veja pendências e direcione os próximos treinamentos.</p>
+            <ul class="checks">
+              <li>Relatórios de progresso e indicadores de conclusão</li>
+              <li>Alertas internos de prazos e pendências</li>
+              <li>Relatório de treinamento em planilha</li>
+            </ul>
+          </div>
+          <div class="mini" style="margin-top:0">
+            <svg viewBox="0 0 420 180" role="img" aria-label="Gráfico ilustrativo de conclusão semanal de treinamentos, subindo de 58% para 92% em seis semanas. Dados fictícios.">
+              <g stroke="#E0E6DF" stroke-width="1"><line x1="36" y1="20" x2="410" y2="20"/><line x1="36" y1="70" x2="410" y2="70"/><line x1="36" y1="120" x2="410" y2="120"/></g>
+              <g fill="#576560" font-size="11" font-family="Inter, system-ui, sans-serif"><text x="0" y="24">100%</text><text x="6" y="74">75%</text><text x="6" y="124">50%</text>
+              <text x="40" y="170">S1</text><text x="112" y="170">S2</text><text x="184" y="170">S3</text><text x="256" y="170">S4</text><text x="328" y="170">S5</text><text x="392" y="170">S6</text></g>
+              <path d="M46 136 L118 122 L190 104 L262 86 L334 62 L400 36 L400 150 L46 150 Z" fill="#B9F480" fill-opacity=".35"/>
+              <path d="M46 136 L118 122 L190 104 L262 86 L334 62 L400 36" fill="none" stroke="#102D29" stroke-width="2.5" stroke-linejoin="round"/>
+              <circle cx="400" cy="36" r="5" fill="#102D29"/>
+              <text x="372" y="22" font-size="12" font-weight="700" fill="#102D29" font-family="Inter, system-ui, sans-serif">92%</text>
+            </svg>
+            <p class="note" style="margin-top:6px">Conclusão semanal · dados ilustrativos</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5. TREINAMENTO -->
+<section class="sec bg-cloud" id="treinamento" aria-labelledby="h-trein">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">Treinamento com validação</span>
+        <h2 class="h2" id="h-trein">Assistir é diferente de aprender.</h2>
+        <p class="lead">Crie uma jornada estruturada e use provas para verificar o que foi aprendido.</p>
+      </div>
+      <div class="mock rise" style="padding:20px" role="img" aria-label="Exemplo fictício de treinamento: vídeo assistido 100%, nota 9,0, nota de corte 8,0 e certificado disponível.">
+        <div aria-hidden="true">
+          <div class="player"><div class="play"><svg width="22" height="22" viewBox="0 0 24 24" fill="#B9F480"><path d="M8 5v14l11-7z"/></svg></div><div class="prog"><i></i></div></div>
+          <div class="result">
+            <div><b>100%</b><small>vídeo assistido</small></div>
+            <div><b>9,0</b><small>nota na prova</small></div>
+            <div><b>8,0</b><small>nota de corte</small></div>
+          </div>
+          <div class="cert"><span>Certificado disponível</span><span class="pill">aprovado</span></div>
+          <p class="note" style="margin-top:10px">Exemplo ilustrativo</p>
+        </div>
+      </div>
+    </div>
+    <ol class="steps" style="margin-top:clamp(48px,6vw,72px);padding:0;list-style:none">
+      <li class="step"><h3>Atribua</h3><p>Direcione conteúdos por cargo, setor ou pessoa.</p></li>
+      <li class="step"><h3>Acompanhe</h3><p>Registre o progresso e a conclusão de cada etapa.</p></li>
+      <li class="step"><h3>Avalie</h3><p>Configure provas e a nota mínima de aprovação.</p></li>
+      <li class="step"><h3>Reforce</h3><p>Direcione quem não atingiu a nota para um novo treinamento.</p></li>
+      <li class="step"><h3>Certifique</h3><p>Emita certificados conforme os requisitos definidos.</p></li>
+    </ol>
+    <p class="note" style="margin-top:28px">O percentual assistido é medido no servidor. Reprodução registrada não comprova atenção nem desempenho profissional.</p>
+  </div>
+</section>
+
+<!-- 6. ONBOARDING -->
+<section class="sec" id="onboarding" aria-labelledby="h-onb">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Onboarding</span>
+      <h2 class="h2" id="h-onb">Do primeiro dia à evolução contínua.</h2>
+      <p class="lead">Prepare quem chega com uma integração padronizada e direcionada à função. Os treinamentos do cargo podem ser atribuídos na admissão, e o período de experiência ganha avisos internos.</p>
+    </div>
+    <ol class="steps six" style="padding:0;list-style:none">
+      <li class="step"><h3>Boas-vindas</h3><p>História, missão e valores.</p></li>
+      <li class="step"><h3>Cultura</h3><p>Comportamentos e responsabilidades.</p></li>
+      <li class="step"><h3>Procedimentos</h3><p>Normas, políticas e documentos.</p></li>
+      <li class="step"><h3>Capacitação</h3><p>Treinamentos específicos da função.</p></li>
+      <li class="step"><h3>Avaliação</h3><p>Verificação do que foi aprendido.</p></li>
+      <li class="step"><h3>Evolução</h3><p>Novos conteúdos e capacitações.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 7. IA -->
+<section class="sec dark" id="ia" aria-labelledby="h-ia">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Onvior Intelligence</span>
+      <h2 class="h2" id="h-ia">O conhecimento a uma pergunta de distância.</h2>
+      <p class="lead">Consulte documentos internos e acelere a criação de materiais de treinamento com inteligência artificial.</p>
+      <ul class="checks" style="margin-top:28px">
+        <li>Consulte normas e procedimentos</li>
+        <li>Gere rascunhos de documentos e perguntas de prova</li>
+        <li>Facilite o acesso ao conhecimento da empresa</li>
+        <li>Revise o conteúdo gerado antes de publicar</li>
+      </ul>
+      <div class="providers" aria-label="Provedores compatíveis"><span>OpenAI</span><span>Anthropic</span><span>Google Gemini</span></div>
+      <p class="note" style="margin-top:20px">Incluída nos planos Professional e Enterprise. A empresa pode usar a própria chave do provedor; nesse caso, o consumo é cobrado pelo provedor. As respostas podem conter erros e devem ser conferidas.</p>
+    </div>
+    <div class="chat rise" role="img" aria-label="Exemplo fictício de conversa com o assistente sobre o manual de atendimento.">
+      <div class="msg me" aria-hidden="true">Como devo fazer o atendimento de um novo cliente?</div>
+      <div class="msg ai" aria-hidden="true">Conforme o manual de atendimento, identifique a necessidade do cliente, registre as informações e siga o procedimento interno.<small>Base: Manual de Atendimento · exemplo ilustrativo</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. DESENVOLVIMENTO -->
+<section class="sec bg-cloud" id="desenvolvimento" aria-labelledby="h-dev">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Desenvolvimento de pessoas</span>
+      <h2 class="h2" id="h-dev">Capacitação não termina quando o treinamento acaba.</h2>
+      <p class="lead">A Onvior conecta aprendizagem, competências e acompanhamento individual. O gestor vê o que cada pessoa precisa desenvolver e acompanha a evolução até o fim. Incluído em todos os planos.</p>
+    </div>
+    <div class="dev-grid">
+      <article class="card"><span class="tag live">Disponível</span><h3>Matriz de competências</h3><p>Defina as competências da empresa e o nível esperado de cada cargo, de 1 a 5, com peso opcional.</p></article>
+      <article class="card"><span class="tag live">Disponível</span><h3>Avaliação de desempenho</h3><p>Abra ciclos de avaliação. O gestor avalia, a pessoa pode fazer a autoavaliação e a devolutiva fica registrada. A pessoa vê a avaliação do gestor depois da devolutiva.</p></article>
+      <article class="card"><span class="tag live">Disponível</span><h3>Feedbacks</h3><p>Registre reconhecimentos e ajustes no modelo Momento, Atitude e Impacto. A pessoa confirma a leitura e registra a posição dela. Correções entram como complemento; o texto original não muda.</p></article>
+      <article class="card wide"><span class="tag live">Disponível</span><h3>PDI · Plano de Desenvolvimento Individual</h3><p>Monte ações com responsável e prazo. A pessoa conta o que fez e o líder valida. O progresso vem das ações validadas.</p></article>
+      <article class="card wide"><span class="tag live">Disponível</span><h3>Acompanhamento da equipe</h3><p>Quem lidera vê treinamentos vencidos, pessoas em integração, marcos do período de experiência, lacunas de competência sem plano e planos que pedem atenção.</p>
+        <ul class="watch" aria-label="Exemplo ilustrativo do painel de acompanhamento">
+          <li><span>Treinamentos vencidos</span><span class="pill warn">3</span></li>
+          <li><span>Pessoas em integração</span><span class="pill">2</span></li>
+          <li><span>Lacunas de competência sem plano</span><span class="pill warn">2</span></li>
+        </ul>
+        <p class="note">Exemplo ilustrativo</p>
+      </article>
+      <article class="card wide" style="grid-column:1/-1"><span class="tag soon">Previsto, sem prazo de entrega</span><h3>Jornadas de aprendizagem para lideranças</h3><p>Trilhas voltadas a gestores.</p></article>
+    </div>
+    <div class="rules">
+      <p>A plataforma organiza o acompanhamento. Ela não decide contratação, promoção nem desligamento, e nenhuma nota aciona decisão automática. O painel aponta; a decisão é sempre do gestor.</p>
+      <p>A auditoria registra os eventos, nunca as notas ou os textos das avaliações e dos feedbacks.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9. SOLUÇÕES -->
+<section class="sec" id="solucoes" aria-labelledby="h-sol">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Soluções</span>
+      <h2 class="h2" id="h-sol">Toda empresa tem conhecimento que precisa ser compartilhado.</h2>
+      <p class="lead">Uma estrutura flexível para diferentes segmentos, portes e necessidades.</p>
+    </div>
+    <div class="segs">
+      <div><h3>Comércio e varejo</h3><p>Atendimento, vendas e processos comerciais.</p></div>
+      <div><h3>Indústrias</h3><p>Procedimentos e capacitação técnica.</p></div>
+      <div><h3>Redes e franquias</h3><p>Cultura e padrões entre unidades.</p></div>
+      <div><h3>Advocacia</h3><p>Conhecimento jurídico e processos internos.</p></div>
+      <div><h3>Serviços</h3><p>Integração e qualidade da operação.</p></div>
+      <div><h3>Energia solar</h3><p>Capacitação técnica e comercial.</p></div>
+      <div><h3>RH</h3><p>Treinamento e desenvolvimento corporativo.</p></div>
+      <div><h3>Logística</h3><p>Normas e capacitações operacionais.</p></div>
+      <div><h3>Consultorias</h3><p>Estruturação de metodologias.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. BENEFÍCIOS -->
+<section class="sec bg-cloud" id="beneficios" aria-labelledby="h-ben">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Para cada perfil</span>
+      <h2 class="h2" id="h-ben">Uma experiência para quem lidera e para quem aprende.</h2>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Benefícios por perfil">
+      <button role="tab" id="tab-emp" aria-controls="pan-emp" aria-selected="true">Empresário</button>
+      <button role="tab" id="tab-rh" aria-controls="pan-rh" aria-selected="false" tabindex="-1">RH</button>
+      <button role="tab" id="tab-ges" aria-controls="pan-ges" aria-selected="false" tabindex="-1">Gestor</button>
+      <button role="tab" id="tab-eq" aria-controls="pan-eq" aria-selected="false" tabindex="-1">Equipe</button>
+    </div>
+    <div class="panel" role="tabpanel" id="pan-emp" aria-labelledby="tab-emp" tabindex="0">
+      <h3>Preserve o conhecimento e prepare a operação para crescer.</h3>
+      <ul class="checks"><li>Processos padronizados</li><li>Conhecimento que fica na empresa</li><li>Visão da capacitação das equipes</li></ul>
+    </div>
+    <div class="panel" role="tabpanel" id="pan-rh" aria-labelledby="tab-rh" tabindex="0" hidden>
+      <h3>Organize a jornada de aprendizagem dos colaboradores.</h3>
+      <ul class="checks"><li>Integração estruturada</li><li>Treinamentos obrigatórios com prazo</li><li>Cargos, setores e unidades organizados</li><li>Ciclos de avaliação, feedbacks e PDI</li></ul>
+    </div>
+    <div class="panel" role="tabpanel" id="pan-ges" aria-labelledby="tab-ges" tabindex="0" hidden>
+      <h3>Lidere com mais informação.</h3>
+      <ul class="checks"><li>Progresso individual</li><li>Resultados de provas</li><li>Treinamentos por função</li><li>Pendências, lacunas de competência e planos que pedem atenção</li></ul>
+    </div>
+    <div class="panel" role="tabpanel" id="pan-eq" aria-labelledby="tab-eq" tabindex="0" hidden>
+      <h3>Aprenda com mais autonomia.</h3>
+      <ul class="checks"><li>Treinamentos acessíveis pelo navegador</li><li>Consulta de procedimentos</li><li>Progresso visível</li><li>Certificados</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- 11. AMBIENTE PRÓPRIO -->
+<section class="sec" id="personalizacao" aria-labelledby="h-pers">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Ambiente próprio</span>
+      <h2 class="h2" id="h-pers">Sua empresa. Seu espaço. Sua universidade corporativa.</h2>
+      <p class="lead">Cada empresa tem um ambiente próprio, separado das demais, com nome e endereço de entrada próprios. Dentro dele ficam seus conteúdos, cargos e colaboradores.</p>
+    </div>
+    <div class="envs" aria-label="Quatro ambientes fictícios">
+      <div class="env"><div class="top">Empresa A<small>/c/empresa-a</small></div><div class="body"><span>42 documentos</span><span>8 treinamentos</span><span>3 unidades</span></div></div>
+      <div class="env"><div class="top">Empresa B<small>/c/empresa-b</small></div><div class="body"><span>17 documentos</span><span>5 treinamentos</span><span>1 unidade</span></div></div>
+      <div class="env"><div class="top">Empresa C<small>/c/empresa-c</small></div><div class="body"><span>63 documentos</span><span>12 treinamentos</span><span>2 unidades</span></div></div>
+      <div class="env"><div class="top">Empresa D<small>/c/empresa-d</small></div><div class="body"><span>29 documentos</span><span>6 treinamentos</span><span>1 unidade</span></div></div>
+    </div>
+    <p class="note" style="margin-top:14px">Empresas e números fictícios.</p>
+  </div>
+</section>
+
+<!-- 12. MOBILE -->
+<section class="sec bg-cloud" id="mobile" aria-labelledby="h-mob">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">No celular</span>
+      <h2 class="h2" id="h-mob">Aprenda onde sua equipe estiver.</h2>
+      <p class="lead">Acesse documentos, treinamentos e provas pelo navegador do celular, do tablet ou do computador. Sem instalar nada.</p>
+      <ul class="checks" style="margin-top:28px">
+        <li>Treinamentos online</li>
+        <li>Consulta de procedimentos</li>
+        <li>Provas de conhecimento</li>
+        <li>Acompanhamento de progresso</li>
+      </ul>
+    </div>
+    <div class="phone rise" role="img" aria-label="Celular com trilhas ilustrativas: Integração 80%, Atendimento 60% e Procedimentos 100%.">
+      <div class="scr" aria-hidden="true">
+        <span class="hi">Olá, Ana</span>
+        <span class="note">Seus treinamentos</span>
+        <div class="tile"><b><span>Integração</span><span>80%</span></b><div class="bar"><i class="g" style="width:80%"></i></div></div>
+        <div class="tile"><b><span>Atendimento</span><span>60%</span></b><div class="bar"><i style="width:60%"></i></div></div>
+        <div class="tile"><b><span>Procedimentos</span><span>100%</span></b><div class="bar"><i class="g" style="width:100%"></i></div></div>
+        <span class="note" style="margin-top:auto;text-align:center">Exemplo ilustrativo</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 13. PLANOS -->
+<section class="sec" id="planos" aria-labelledby="h-planos">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">Planos</span>
+      <h2 class="h2" id="h-planos">Uma plataforma que cresce com sua empresa.</h2>
+      <p class="lead">Escolha a estrutura ideal. Desenvolvimento de pessoas está em todos os planos; a inteligência artificial entra no Professional e no Enterprise.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;align-items:center">
+      <fieldset class="billing" id="billing">
+        <legend>Modalidade de contratação (simulação)</legend>
+        <label><input type="radio" name="billing" value="mensal" checked>Mensal</label>
+        <label><input type="radio" name="billing" value="anual">Anual −5%</label>
+        <label><input type="radio" name="billing" value="antecipado">Anual antecipado −10%</label>
+      </fieldset>
+      <p class="sim-note"><span><strong>Simulação comercial.</strong> Valores propostos; condições finais na proposta. As modalidades anuais são uma proposta e ainda não estão disponíveis para contratação automática.</span></p>
+    </div>
+    <div class="plans">
+      <article class="plan" aria-labelledby="p-ess">
+        <h3 id="p-ess">Essential</h3>
+        <p class="desc">Organize o conhecimento e capacite sua equipe.</p>
+        <div aria-live="polite"><div class="price" data-price="essential">R$ 497,00<small>/mês</small></div><div class="price-sub" data-sub="essential">Contratação mensal · implantação a partir de R$ 1.490</div></div>
+        <div class="cap"><span>10 colaboradores</span><span>1 unidade</span></div>
+        <ul class="checks">
+          <li>Ambiente próprio da empresa</li>
+          <li>Base de conhecimento, versões e leitura obrigatória</li>
+          <li>Permissões de acesso</li>
+          <li>Treinamentos com vídeo acompanhado, prova, nota de corte, retreinamento e certificado</li>
+          <li>Competências, avaliações, feedbacks e PDI</li>
+          <li>Relatórios de progresso</li>
+          <li>Suporte padrão</li>
+        </ul>
+        <a class="btn btn-ghost" href="#contato" data-plan="Essential">Conhecer o Essential</a>
+      </article>
+      <article class="plan feat" aria-labelledby="p-pro">
+        <span class="badge">Com inteligência artificial</span>
+        <h3 id="p-pro">Professional</h3>
+        <p class="desc">Profissionalize a aprendizagem da sua empresa.</p>
+        <div aria-live="polite"><div class="price" data-price="professional">R$ 997,00<small>/mês</small></div><div class="price-sub" data-sub="professional">Contratação mensal · implantação a partir de R$ 3.490</div></div>
+        <div class="cap"><span>50 colaboradores</span><span>3 unidades</span></div>
+        <ul class="checks">
+          <li>Tudo do Essential</li>
+          <li>Assistente de IA baseado nos documentos</li>
+          <li>Rascunhos de documentos e perguntas de prova com IA</li>
+          <li>OpenAI, Anthropic ou Google Gemini</li>
+          <li>Suporte ampliado</li>
+        </ul>
+        <a class="btn btn-primary" href="#contato" data-plan="Professional">Conhecer o Professional</a>
+      </article>
+      <article class="plan ent" aria-labelledby="p-ent">
+        <h3 id="p-ent">Enterprise</h3>
+        <p class="desc">Para grandes empresas, redes, franquias e operações complexas.</p>
+        <div><div class="price">Sob consulta</div><div class="price-sub" style="color:var(--on-dark-muted)">Licenciamento dimensionado na proposta</div></div>
+        <div class="cap"><span>Colaboradores sob medida</span><span>Unidades sob medida</span></div>
+        <ul class="checks">
+          <li>Tudo do Professional</li>
+          <li>Licenciamento sob medida</li>
+          <li>Implantação personalizada</li>
+          <li>Capacitação de gestores e administradores</li>
+          <li>Suporte prioritário</li>
+          <li>Integrações avaliadas sob demanda</li>
+        </ul>
+        <a class="btn btn-growth" href="#contato" data-plan="Enterprise" data-enterprise>Solicitar proposta personalizada</a>
+      </article>
+    </div>
+
+    <div class="table-wrap" role="region" aria-labelledby="cmp-cap" tabindex="0">
+      <table>
+        <caption id="cmp-cap">Comparativo dos planos</caption>
+        <thead><tr><th scope="col">Recursos</th><th scope="col">Essential</th><th scope="col">Professional</th><th scope="col">Enterprise</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Colaboradores incluídos</th><td>10</td><td>50</td><td>Personalizado</td></tr>
+          <tr><th scope="row">Unidades incluídas</th><td>1</td><td>3</td><td>Personalizado</td></tr>
+          <tr><th scope="row">Ambiente próprio com endereço de entrada</th><td class="yes">✓<span class="sr-only"> incluído</span></td><td class="yes">✓<span class="sr-only"> incluído</span></td><td class="yes">✓<span class="sr-only"> incluído</span></td></tr>
+          <tr><th scope="row">Base de conhecimento e documentos</th><td class="yes">✓<span class="sr-only"> incluído</span></td><td class="yes">✓<span class="sr-only"> incluído</span></td><td class="yes">✓<span class="sr-only"> incluído</span></td></tr>
+          <tr><th scope="row">Leitura obrigatória e histórico de versões</th><td class="yes">✓<span class="sr-only"> incluído</span></td><td class="yes">✓<span class="sr-only"> incluído</span></td><td class="yes">✓<span class="sr-only"> incluído</span></td></tr>
+          <tr><th scope="row">Permissões por papel, unidade, setor, cargo e pessoa</th><td class="yes">✓<span class="sr-only"> incluído</span></td><td class="yes">✓<span class="sr-only"> incluído</span></td><td class="yes">✓<span class="sr-only"> incluído</span></td></tr>
+          <tr><th scope="row">Treinamentos com vídeo acompanhado, prova, nota de corte, retreinamento e certificado</th><td class="yes">✓<span class="sr-only"> incluído</span></td><td class="yes">✓<span class="sr-only"> incluído</span></td><td class="yes">✓<span class="sr-only"> incluído</span></td></tr>
+          <tr><th scope="row">Cadastro e histórico de colaboradores</th><td class="yes">✓<span class="sr-only"> incluído</span></td><td class="yes">✓<span class="sr-only"> incluído</span></td><td class="yes">✓<span class="sr-only"> incluído</span></td></tr>
+          <tr><th scope="row">Competências, avaliações de desempenho, feedbacks e PDI</th><td class="yes">✓<span class="sr-only"> incluído</span></td><td class="yes">✓<span class="sr-only"> incluído</span></td><td class="yes">✓<span class="sr-only"> incluído</span></td></tr>
+          <tr><th scope="row">Relatórios de progresso e planilha de treinamento</th><td class="yes">✓<span class="sr-only"> incluído</span></td><td class="yes">✓<span class="sr-only"> incluído</span></td><td class="yes">✓<span class="sr-only"> incluído</span></td></tr>
+          <tr><th scope="row">Inteligência artificial (assistente, rascunhos e perguntas de prova)</th><td class="no">—<span class="sr-only"> não incluído</span></td><td class="yes">✓<span class="sr-only"> incluído</span></td><td class="yes">✓<span class="sr-only"> incluído</span></td></tr>
+          <tr><th scope="row">Suporte</th><td>Padrão</td><td>Ampliado</td><td>Prioritário</td></tr>
+          <tr><th scope="row">Implantação assistida (valor único)</th><td>A partir de R$ 1.490</td><td>A partir de R$ 3.490</td><td>Personalizada, sob consulta</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 14. CALCULADORA -->
+<section class="sec bg-cloud" id="calculadora" aria-labelledby="h-calc">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Simulador</span>
+      <h2 class="h2" id="h-calc">Descubra a estrutura ideal para sua empresa.</h2>
+      <p class="lead">Informe o tamanho da equipe e veja o plano indicado. É uma simulação comercial: valores propostos; condições finais na proposta.</p>
+    </div>
+    <div class="calc">
+      <form class="card calc-in" id="calc-form" novalidate>
+        <div class="field"><label for="c-colab">Colaboradores ativos</label><input id="c-colab" type="number" inputmode="numeric" min="1" step="1" value="20" required aria-describedby="c-colab-h"><small id="c-colab-h">Número inteiro, a partir de 1.</small></div>
+        <div class="field"><label for="c-units">Unidades</label><input id="c-units" type="number" inputmode="numeric" min="1" step="1" value="1" required aria-describedby="c-units-h"><small id="c-units-h">Lojas, filiais ou sedes. Número inteiro, a partir de 1.</small></div>
+        <div class="field"><label for="c-mod">Modalidade</label>
+          <select id="c-mod"><option value="mensal">Mensal</option><option value="anual">Anual pago mensalmente (−5%)</option><option value="antecipado">Anual antecipado (−10%)</option></select>
+          <small>Sincronizada com o seletor dos planos.</small></div>
+        <label class="chk"><input id="c-ai" type="checkbox"><span>Preciso de inteligência artificial (assistente, rascunhos e perguntas de prova)</span></label>
+        <p class="err" id="calc-err" role="alert" hidden></p>
+      </form>
+      <div class="calc-out" aria-live="polite" aria-atomic="true" id="calc-out">
+        <div><span class="eyebrow" style="margin-bottom:8px">Plano indicado</span><h3 id="r-plan">Essential</h3><p class="why" id="r-why">Para 20 colaboradores em 1 unidade, o Essential tem a menor mensalidade.</p></div>
+        <div class="figs" id="r-figs">
+          <div><b id="r-month">R$ 696,00</b><small id="r-month-l">mensalidade simulada</small></div>
+          <div><b id="r-per">R$ 34,80</b><small>por colaborador ao mês</small></div>
+          <div><b id="r-save">—</b><small>economia em 12 meses</small></div>
+          <div><b id="r-year">—</b><small>total anual antecipado</small></div>
+        </div>
+        <p class="note" id="r-note">Simulação comercial. Valores propostos; condições finais na proposta. Implantação à parte: a partir de R$ 1.490 (Essential) e R$ 3.490 (Professional).</p>
+        <div><a class="btn btn-primary" href="#contato" id="calc-cta">Usar esta simulação no pedido de demonstração</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 15. ADICIONAIS -->
+<section class="sec" id="adicionais" aria-labelledby="h-add">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Sob medida</span>
+      <h2 class="h2" id="h-add">Ajuste a Onvior ao tamanho da sua operação.</h2>
+      <p class="lead">Capacidade e serviços extras entram na proposta comercial, conforme a necessidade.</p>
+    </div>
+    <div class="grid-2">
+      <article class="card"><h3>Mais colaboradores e unidades</h3><p>Se a equipe passar do que o plano inclui, a capacidade é ampliada na proposta.</p></article>
+      <article class="card"><h3>Inteligência artificial</h3><p>Nos planos Professional e Enterprise. Com chave própria, o consumo é cobrado pelo provedor escolhido.</p></article>
+      <article class="card"><h3>Integrações</h3><p>Conexão com outros sistemas, após avaliação de viabilidade e escopo.</p></article>
+      <article class="card"><h3>Consultoria</h3><p>Apoio para estruturar treinamentos e o desenvolvimento das equipes.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ENTERPRISE (sem nenhum valor público) -->
+<section class="sec dark" id="enterprise" aria-labelledby="h-ent">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Enterprise</span>
+      <h2 class="h2" id="h-ent">Grandes operações exigem soluções à altura.</h2>
+      <p class="lead">Conecte o conhecimento da organização, padronize processos entre unidades e construa uma estrutura corporativa de aprendizagem.</p>
+      <ul class="checks" style="margin-top:28px">
+        <li>Licenciamento dimensionado</li>
+        <li>Unidades, setores, cargos e lideranças organizados</li>
+        <li>Implantação especializada</li>
+        <li>Treinamento de administradores e lideranças</li>
+        <li>Atendimento consultivo</li>
+        <li>Condições mensais ou anuais personalizadas</li>
+      </ul>
+      <div class="actions"><a class="btn btn-primary" href="#contato" data-plan="Enterprise" data-enterprise>Converse com um especialista</a></div>
+    </div>
+    <svg class="ent-map rise" viewBox="0 0 480 360" role="img" aria-label="Diagrama ilustrativo: uma matriz conectada a três unidades fictícias, cada uma com gestor local.">
+      <g stroke="#B9F480" stroke-opacity=".55" stroke-width="1.5" fill="none">
+        <path d="M240 112 V160 H80 V214"/><path d="M240 160 V214"/><path d="M240 160 H400 V214"/>
+      </g>
+      <rect x="150" y="40" width="180" height="72" rx="20" fill="#1A3F39" stroke="#B9F480" stroke-opacity=".5"/>
+      <text x="240" y="72" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">Matriz</text>
+      <text x="240" y="94" text-anchor="middle" fill="#A9BCB4" font-size="12">Administração central</text>
+      <g font-size="14">
+        <rect x="10" y="214" width="140" height="96" rx="18" fill="#1A3F39"/>
+        <text x="80" y="246" text-anchor="middle" fill="#FFFFFF" font-weight="700">Unidade Norte</text>
+        <text x="80" y="270" text-anchor="middle" fill="#A9BCB4" font-size="12">Gestor local</text>
+        <rect x="44" y="284" width="72" height="8" rx="4" fill="#B9F480" fill-opacity=".8"/>
+        <rect x="170" y="214" width="140" height="96" rx="18" fill="#1A3F39"/>
+        <text x="240" y="246" text-anchor="middle" fill="#FFFFFF" font-weight="700">Unidade Centro</text>
+        <text x="240" y="270" text-anchor="middle" fill="#A9BCB4" font-size="12">Gestor local</text>
+        <rect x="204" y="284" width="56" height="8" rx="4" fill="#B9F480" fill-opacity=".8"/>
+        <rect x="330" y="214" width="140" height="96" rx="18" fill="#1A3F39"/>
+        <text x="400" y="246" text-anchor="middle" fill="#FFFFFF" font-weight="700">Unidade Sul</text>
+        <text x="400" y="270" text-anchor="middle" fill="#A9BCB4" font-size="12">Gestor local</text>
+        <rect x="364" y="284" width="64" height="8" rx="4" fill="#B9F480" fill-opacity=".8"/>
+      </g>
+      <text x="240" y="346" text-anchor="middle" fill="#A9BCB4" font-size="11">Estrutura ilustrativa</text>
+    </svg>
+  </div>
+</section>
+
+<!-- 17. IMPLANTAÇÃO -->
+<section class="sec" id="implantacao" aria-labelledby="h-imp">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Implantação personalizada</span>
+      <h2 class="h2" id="h-imp">Não entregamos apenas um software.</h2>
+      <p class="lead">Ajudamos a estruturar sua operação conforme o segmento, o porte e os objetivos da empresa. Essential a partir de R$ 1.490 e Professional a partir de R$ 3.490, em valor único. No Enterprise, escopo e investimento ficam na proposta.</p>
+    </div>
+    <ol class="steps six" style="padding:0;list-style:none">
+      <li class="step"><h3>Diagnóstico</h3><p>Levantamento da estrutura e das necessidades.</p></li>
+      <li class="step"><h3>Configuração</h3><p>Ambiente da empresa, nome e endereço de entrada.</p></li>
+      <li class="step"><h3>Estruturação</h3><p>Colaboradores, cargos, acessos e unidades.</p></li>
+      <li class="step"><h3>Preparação</h3><p>Trilhas iniciais conforme o escopo.</p></li>
+      <li class="step"><h3>Capacitação</h3><p>Orientação de gestores e administradores.</p></li>
+      <li class="step"><h3>Homologação</h3><p>Validação das configurações e início do uso.</p></li>
+    </ol>
+    <p class="note" style="margin-top:28px">Produção de conteúdo, gravação de vídeos, visitas presenciais, integrações complexas e desenvolvimento exclusivo são orçados à parte.</p>
+  </div>
+</section>
+
+<!-- 18. SEGURANÇA -->
+<section class="sec bg-cloud" id="seguranca" aria-labelledby="h-seg">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Segurança e privacidade</span>
+      <h2 class="h2" id="h-seg">Seu conhecimento é um patrimônio da empresa.</h2>
+    </div>
+    <div class="grid-2">
+      <article class="card"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></div><h3>Espaço isolado</h3><p>Cada empresa tem o próprio espaço, separado das demais.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><h3>Controle de acesso</h3><p>Permissões por papel (administrador, editor, membro) e por unidade, setor, cargo ou pessoa.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></svg></div><h3>Histórico de versões</h3><p>Acompanhe as alterações de cada documento.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6l1 2h3v14H5V6h3z"/><path d="M9 12h6"/><path d="M9 16h4"/></svg></div><h3>Auditoria administrativa</h3><p>As ações administrativas ficam registradas, sem guardar senhas nem conteúdo.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 19. DEMONSTRAÇÃO -->
+<section class="sec" id="demonstracao" aria-labelledby="h-demo">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">Demonstração</span>
+      <h2 class="h2" id="h-demo">Veja como sua empresa pode usar a Onvior.</h2>
+      <p class="lead">Na demonstração, mostramos o painel administrativo, os documentos, os treinamentos, a experiência do colaborador, os relatórios e a IA.</p>
+    </div>
+    <!-- PRÉVIA: espaço reservado para o vídeo oficial. Ocultar na publicação se ainda não houver vídeo. -->
+    <div class="demo-box">
+      <div class="play" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="#B9F480"><path d="M8 5v14l11-7z"/></svg></div>
+      <strong style="color:var(--white);font-size:1.25rem">Vídeo de apresentação em produção</strong>
+      <p>Enquanto isso, agende uma conversa e veja a plataforma ao vivo.</p>
+      <a class="btn btn-primary" href="#contato" data-cta="demo">Solicitar demonstração</a>
+    </div>
+    <div class="chips" style="margin-top:20px" aria-label="Roteiro da demonstração"><span>Painel administrativo</span><span>Documentos</span><span>Treinamentos</span><span>Experiência do colaborador</span><span>Relatórios</span><span>IA</span></div>
+  </div>
+</section>
+
+<!-- 20. FAQ -->
+<section class="sec bg-cloud" id="faq" aria-labelledby="h-faq">
+  <div class="wrap">
+    <div class="head center"><span class="eyebrow">Perguntas frequentes</span><h2 class="h2" id="h-faq">Dúvidas comuns.</h2></div>
+    <div class="faq">
+      <details><summary>O que é a Onvior?</summary><p>Uma plataforma de gestão do conhecimento, treinamento e desenvolvimento corporativo. Ela conecta documentos, aprendizagem, pessoas e inteligência artificial.</p></details>
+      <details><summary>A Onvior é um LMS?</summary><p>Sim. Além da gestão de aprendizagem, tem gestão do conhecimento e ferramentas de acompanhamento das equipes.</p></details>
+      <details><summary>Para quais empresas é indicada?</summary><p>Pequenas, médias e grandes empresas que precisam organizar processos, integrar funcionários e capacitar equipes.</p></details>
+      <details><summary>Posso contratar com poucos funcionários?</summary><p>Sim. O Essential inclui 10 colaboradores e 1 unidade.</p></details>
+      <details><summary>E se minha equipe passar do limite do plano?</summary><p>A capacidade é ampliada na proposta comercial. Use o simulador para ter uma referência; os valores são propostos e as condições finais ficam na proposta.</p></details>
+      <details><summary>Como funciona o Enterprise?</summary><p>Nossa equipe dimensiona a operação e apresenta uma proposta personalizada. Não divulgamos preço do Enterprise.</p></details>
+      <details><summary>Cada empresa tem um ambiente separado?</summary><p>Sim. Cada empresa tem um espaço próprio, isolado das demais, com nome e endereço de entrada próprios.</p></details>
+      <details><summary>Existem conteúdos prontos?</summary><p>Há modelos prontos de documentos para começar. O foco é estruturar o conhecimento da sua empresa.</p></details>
+      <details><summary>Posso usar meus vídeos e documentos?</summary><p>Sim. Você importa Word e PDF. Nos treinamentos, use vídeos do YouTube ou arquivos .mp4. Os documentos também aceitam vídeos incorporados.</p></details>
+      <details><summary>Posso criar provas e certificados?</summary><p>Sim. Há provas com nota de corte, retreinamento e certificados conforme os requisitos que você definir.</p></details>
+      <details><summary>Os módulos de desenvolvimento estão em todos os planos?</summary><p>Sim. Matriz de competências, avaliações de desempenho, feedbacks e PDI estão no Essential, no Professional e no Enterprise.</p></details>
+      <details><summary>Como funciona a IA?</summary><p>Nos planos Professional e Enterprise. Funciona com OpenAI, Anthropic ou Google Gemini. Com chave própria da empresa, o consumo é cobrado pelo provedor. Revise sempre o conteúdo gerado.</p></details>
+      <details><summary>Preciso instalar um aplicativo?</summary><p>Não. O acesso é pelo navegador do celular, do tablet ou do computador.</p></details>
+      <details><summary>Posso contratar mensal ou anualmente?</summary><p>A proposta comercial prevê contratação mensal e anual. Os descontos mostrados na página são uma simulação; as condições finais ficam na proposta.</p></details>
+      <details><summary>A implantação está inclusa?</summary><p>Não. É um valor único, à parte da mensalidade: a partir de R$ 1.490 no Essential e a partir de R$ 3.490 no Professional, conforme o escopo. No Enterprise, é definida na proposta.</p></details>
+      <details><summary>Substitui folha de pagamento ou ERP?</summary><p>Não. A Onvior complementa esses sistemas com conhecimento, aprendizagem e desenvolvimento de pessoas.</p></details>
+      <details><summary>Posso solicitar integrações?</summary><p>Sim. Viabilidade, escopo e condições são avaliados caso a caso.</p></details>
+      <details><summary>Como conhecer a plataforma?</summary><p>Solicite uma demonstração. Vamos entender sua operação e mostrar os recursos adequados à sua empresa.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 21. MANIFESTO -->
+<section class="sec dark manifesto" id="manifesto" aria-labelledby="h-man">
+  <div class="wrap">
+    <span class="eyebrow">Manifesto</span>
+    <h2 class="big" id="h-man">Empresas evoluem quando o conhecimento começa a <em>transformar pessoas.</em></h2>
+    <p class="lead">Acreditamos que aprender deve fazer parte da cultura de uma organização. Que a tecnologia deve simplificar o desenvolvimento. E que pessoas preparadas constroem empresas melhores.</p>
+    <p class="sign">Organize o conhecimento. Desenvolva pessoas. Transforme empresas.</p>
+    <p class="note" style="margin-top:8px">Onvior — People &amp; Knowledge</p>
+  </div>
+</section>
+
+<!-- 22. CONTATO -->
+<section class="sec bg-cloud" id="contato" aria-labelledby="h-cont">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Demonstração</span>
+      <h2 class="h2" id="h-cont">O próximo nível da sua empresa começa pelas pessoas.</h2>
+      <p class="lead">Conte um pouco sobre sua operação. Vamos mostrar como estruturar treinamentos, organizar o conhecimento e preparar a equipe para crescer.</p>
+    </div>
+    <form class="form-card" id="lead-form" novalidate>
+      <div class="form-grid">
+        <div class="field"><label for="f-nome">Nome completo <span class="req">(obrigatório)</span></label><input id="f-nome" name="nome" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="f-empresa">Empresa <span class="req">(obrigatório)</span></label><input id="f-empresa" name="empresa" type="text" autocomplete="organization" required></div>
+        <div class="field"><label for="f-email">E-mail profissional <span class="req">(obrigatório)</span></label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="f-tel">WhatsApp <span class="req">(obrigatório)</span></label><input id="f-tel" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="(11) 90000-0000" pattern="[0-9()+\s.\-]{10,20}" required></div>
+        <div class="field"><label for="f-cargo">Cargo</label><input id="f-cargo" name="cargo" type="text" autocomplete="organization-title"></div>
+        <div class="field"><label for="f-seg">Segmento</label>
+          <select id="f-seg" name="segmento"><option value="">Selecione</option><option>Comércio e varejo</option><option>Indústria</option><option>Redes e franquias</option><option>Serviços</option><option>Advocacia</option><option>Energia solar</option><option>Consultoria</option><option>Outro</option></select></div>
+        <div class="field"><label for="f-colab">Colaboradores <span class="req">(obrigatório)</span></label><input id="f-colab" name="colaboradores" type="number" inputmode="numeric" min="1" step="1" required></div>
+        <div class="field"><label for="f-units">Unidades <span class="req">(obrigatório)</span></label><input id="f-units" name="unidades" type="number" inputmode="numeric" min="1" step="1" required></div>
+        <div class="field"><label for="f-nec">Principal necessidade</label>
+          <select id="f-nec" name="necessidade"><option value="">Selecione</option><option>Integração</option><option>Treinamento</option><option>Conhecimento</option><option>Padronização</option><option>Desenvolvimento</option><option>Outra</option></select></div>
+        <div class="field"><label for="f-int">Plano ou recurso de interesse</label>
+          <select id="f-int" name="interesse"><option value="">Selecione</option><option>Quero orientação</option><option>Essential</option><option>Professional</option><option>Enterprise</option></select></div>
+        <p class="privacy full">Usamos estes dados só para responder ao seu pedido de demonstração e preparar a proposta. Veja a <a href="#pendente" data-pendente="Política de privacidade">política de privacidade</a>.</p>
+        <label class="chk full"><input id="f-mkt" name="marketing" type="checkbox"><span>Quero receber conteúdos e novidades da Onvior por e-mail. Opcional; você pode cancelar quando quiser.</span></label>
+        <div class="full"><button class="btn btn-primary" type="submit">Solicitar demonstração</button></div>
+      </div>
+      <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#inicio" aria-label="Onvior, ir para o início"><img src="assets/logo-onvior-claro.png" alt="Onvior" width="144" height="30"></a>
+        <p style="margin-top:12px;color:var(--white);font-weight:600">Onvior — People &amp; Knowledge</p>
+        <p style="margin-top:4px">Pessoas preparadas. Empresas melhores.</p>
+      </div>
+      <nav aria-label="Plataforma"><h4>Plataforma</h4><ul>
+        <li><a href="#knowledge">Knowledge</a></li><li><a href="#academy">Academy</a></li><li><a href="#people">People</a></li><li><a href="#intelligence">Intelligence</a></li><li><a href="#insights">Insights</a></li></ul></nav>
+      <nav aria-label="Soluções"><h4>Soluções</h4><ul>
+        <li><a href="#treinamento">Treinamento corporativo</a></li><li><a href="#onboarding">Onboarding</a></li><li><a href="#desenvolvimento">Desenvolvimento</a></li><li><a href="#solucoes">Segmentos</a></li><li><a href="#enterprise">Enterprise</a></li><li><a href="#planos">Planos</a></li></ul></nav>
+      <nav aria-label="Institucional"><h4>Institucional</h4><ul>
+        <li><a href="#manifesto">Sobre</a></li><li><a href="#contato">Contato</a></li>
+        <!-- URL TEMPORÁRIA de login (Easypanel). Trocar pelo domínio oficial antes de publicar. -->
+        <li><a href="https://onvior-app.wxxeb9.easypanel.host/" rel="noopener">Entrar</a></li>
+        <li><a href="#pendente" data-pendente="Suporte">Suporte</a></li>
+        <li><a href="#pendente" data-pendente="Termos de uso">Termos de uso</a></li>
+        <li><a href="#pendente" data-pendente="Política de privacidade">Privacidade</a></li></ul></nav>
+    </div>
+    <div class="foot-bottom"><span>© 2026 Onvior. Todos os direitos reservados.</span><span>Prévia: interfaces e números ilustrativos; valores são propostas comerciais.</span></div>
+  </div>
+</footer>
+
+<div class="toast" id="pendente" role="status" aria-live="polite" hidden><span id="pendente-txt">Disponível em breve.</span><button type="button" id="pendente-x">Fechar</button></div>
+
+<script>
+(function(){
+  'use strict';
+  document.documentElement.classList.add('js');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- Eventos (stub) ----------
+     Nomes da seção 30 da especificação. Na prévia só escrevem no console.
+     Nunca enviar dados pessoais (nome, e-mail, telefone) nos parâmetros.
+     generate_lead: disparar só depois de o servidor confirmar o envio.
+     schedule_demo, qualified_lead e purchase nascem no CRM/servidor, não no navegador. */
+  var EVENTOS = ['page_view','view_brand_meaning','view_module','view_pricing','select_plan','select_billing_period','calculator_interaction','enterprise_interest','click_demo','form_start','generate_lead','schedule_demo','qualified_lead','purchase'];
+  function track(name, data){
+    if (EVENTOS.indexOf(name) === -1) return;
+    try { console.log('[track]', name, data || {}); } catch(e){}
+  }
+  track('page_view', { page: 'landing' });
+
+  /* ---------- Menu mobile ---------- */
+  var menuBtn = document.querySelector('.menu-btn'), menu = document.getElementById('menu');
+  function closeMenu(){ menu.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false'); menuBtn.setAttribute('aria-label','Abrir menu'); }
+  menuBtn.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+  });
+  menu.addEventListener('click', function(e){ if (e.target.closest('a')) closeMenu(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && menu.classList.contains('open')) { closeMenu(); menuBtn.focus(); } });
+
+  /* ---------- Observadores de visualização ---------- */
+  var seen = {};
+  function once(key, fn){ if (!seen[key]) { seen[key] = true; fn(); } }
+  var io = 'IntersectionObserver' in window ? new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if (!en.isIntersecting) return;
+      var el = en.target;
+      if (el.classList.contains('rise')) el.classList.add('in');
+      if (el.dataset.module) once('m-' + el.dataset.module, function(){ track('view_module', { module: el.dataset.module }); });
+      if (el.id === 'planos') once('pricing', function(){ track('view_pricing'); });
+      if (el.id === 'significado-onvior') once('brand', function(){ track('view_brand_meaning'); autoSplit(); });
+    });
+  }, { threshold: 0.35 }) : null;
+  var watched = document.querySelectorAll('.rise, [data-module], #planos, #significado-onvior');
+  if (io) watched.forEach(function(el){ io.observe(el); });
+  else document.querySelectorAll('.rise').forEach(function(el){ el.classList.add('in'); });
+
+  /* ---------- ON + VI + OR ---------- */
+  var word = document.getElementById('brand-word'), toggle = document.getElementById('brand-toggle'), userToggled = false;
+  function setSplit(on){
+    word.classList.toggle('is-split', on);
+    toggle.setAttribute('aria-pressed', String(on));
+    toggle.textContent = on ? 'Recompor a marca' : 'Desmontar a marca';
+  }
+  function autoSplit(){ if (!userToggled && !reduce) setTimeout(function(){ if (!userToggled) setSplit(true); }, 250); }
+  if (reduce) setSplit(true); /* versão estática: composição já separada, sem transição */
+  toggle.addEventListener('click', function(){ userToggled = true; setSplit(!word.classList.contains('is-split')); });
+
+  /* ---------- Abas de perfil ---------- */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function selectTab(t, focus){
+    tabs.forEach(function(x){
+      var sel = x === t;
+      x.setAttribute('aria-selected', String(sel));
+      x.tabIndex = sel ? 0 : -1;
+      document.getElementById(x.getAttribute('aria-controls')).hidden = !sel;
+    });
+    if (focus) t.focus();
+  }
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ selectTab(t); });
+    t.addEventListener('keydown', function(e){
+      var n = null;
+      if (e.key === 'ArrowRight') n = tabs[(i + 1) % tabs.length];
+      if (e.key === 'ArrowLeft') n = tabs[(i - 1 + tabs.length) % tabs.length];
+      if (e.key === 'Home') n = tabs[0];
+      if (e.key === 'End') n = tabs[tabs.length - 1];
+      if (n) { e.preventDefault(); selectTab(n, true); }
+    });
+  });
+
+  /* ---------- Preços (simulação comercial; só Essential e Professional) ---------- */
+  var FATOR = { mensal: 1, anual: 0.95, antecipado: 0.90 };
+  var BASE = { essential: 497, professional: 997 };
+  var brl = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
+  function money(cents){ return brl.format(cents / 100); }
+  function equivCents(base, mod){ return Math.round(Math.round(base * 100) * FATOR[mod]); }
+  var billing = 'mensal';
+
+  function renderPlans(){
+    ['essential','professional'].forEach(function(p){
+      var eq = equivCents(BASE[p], billing);
+      var priceEl = document.querySelector('[data-price="' + p + '"]');
+      var subEl = document.querySelector('[data-sub="' + p + '"]');
+      priceEl.innerHTML = money(eq) + '<small>/mês' + (billing === 'antecipado' ? ' equivalente' : '') + '</small>';
+      var imp = ' · implantação a partir de ' + (p === 'essential' ? 'R$ 1.490' : 'R$ 3.490');
+      subEl.textContent = (billing === 'mensal' ? 'Contratação mensal'
+        : billing === 'anual' ? 'Anual pago mensalmente · simulação'
+        : money(eq * 12) + ' por 12 meses, à vista · simulação') + imp;
+    });
+  }
+  function setBilling(mod, source){
+    if (!FATOR.hasOwnProperty(mod)) return;
+    billing = mod;
+    var r = document.querySelector('input[name="billing"][value="' + mod + '"]'); if (r) r.checked = true;
+    document.getElementById('c-mod').value = mod;
+    renderPlans(); calc();
+    if (source) track('select_billing_period', { period: mod, source: source });
+  }
+  document.querySelectorAll('input[name="billing"]').forEach(function(r){
+    r.addEventListener('change', function(){ setBilling(r.value, 'planos'); });
+  });
+
+  /* ---------- Calculadora ----------
+     Regras da especificação (seção 18), só para Essential e Professional:
+     E = 497 + max(0, colaboradores - 10) * 19,90  (somente 1 unidade)
+     P = 997 + max(0, colaboradores - 50) * 14 + max(0, unidades - 3) * 119
+     Acima de 100 colaboradores ou de 5 unidades: Enterprise, sem nenhum valor. */
+  var cColab = document.getElementById('c-colab'), cUnits = document.getElementById('c-units'), cMod = document.getElementById('c-mod'), cAI = document.getElementById('c-ai');
+  var calcErr = document.getElementById('calc-err'), figs = document.getElementById('r-figs');
+  var lastCalc = null;
+  function intVal(el){ var v = el.value.trim(); return /^\d+$/.test(v) ? parseInt(v, 10) : NaN; }
+  function calc(){
+    var colab = intVal(cColab), units = intVal(cUnits), mod = cMod.value, needAI = cAI.checked;
+    var bad = [];
+    [[cColab, colab, 'colaboradores'], [cUnits, units, 'unidades']].forEach(function(x){
+      var ok = !isNaN(x[1]) && x[1] >= 1;
+      x[0].setAttribute('aria-invalid', String(!ok));
+      if (!ok) bad.push(x[2]);
+    });
+    if (bad.length){
+      calcErr.hidden = false;
+      calcErr.textContent = 'Informe um número inteiro a partir de 1 em ' + bad.join(' e ') + '.';
+      lastCalc = null; return;
+    }
+    calcErr.hidden = true;
+    var plan, base, why;
+    if (colab > 100 || units > 5){
+      lastCalc = { plan: 'Enterprise', colab: colab, units: units };
+      document.getElementById('r-plan').textContent = 'Enterprise';
+      document.getElementById('r-why').textContent = 'Acima de 100 colaboradores ou de 5 unidades, montamos uma proposta sob medida. Não há valor público para o Enterprise.';
+      figs.hidden = true;
+      document.getElementById('r-note').textContent = 'Fale com um especialista para dimensionar a operação.';
+      var cta = document.getElementById('calc-cta'); cta.textContent = 'Solicitar proposta Enterprise';
+      once('calc-ent-' + colab + '-' + units, function(){ track('enterprise_interest', { source: 'calculadora' }); });
+      return;
+    }
+    var P = 997 + Math.max(0, colab - 50) * 14 + Math.max(0, units - 3) * 119;
+    var E = units === 1 ? 497 + Math.max(0, colab - 10) * 19.90 : null;
+    var unitTxt = units === 1 ? '1 unidade' : units + ' unidades';
+    if (needAI){ plan = 'Professional'; base = P; why = 'A inteligência artificial está no Professional e no Enterprise.'; }
+    else if (E === null){ plan = 'Professional'; base = P; why = 'O Essential atende 1 unidade. Com ' + unitTxt + ', o indicado é o Professional.'; }
+    else if (E <= P){ plan = 'Essential'; base = E; why = 'Para ' + colab + ' colaboradores em 1 unidade, o Essential tem a menor mensalidade.'; }
+    else { plan = 'Professional'; base = P; why = 'Com ' + colab + ' colaboradores, o Professional fica mais em conta que o Essential.'; }
+    var baseC = Math.round(base * 100), eq = Math.round(baseC * FATOR[mod]);
+    lastCalc = { plan: plan, colab: colab, units: units };
+    document.getElementById('r-plan').textContent = plan;
+    document.getElementById('r-why').textContent = why;
+    figs.hidden = false;
+    document.getElementById('r-month').textContent = money(eq);
+    document.getElementById('r-month-l').textContent = mod === 'antecipado' ? 'mensalidade equivalente simulada' : 'mensalidade simulada';
+    document.getElementById('r-per').textContent = money(Math.round(eq / colab));
+    document.getElementById('r-save').textContent = mod === 'mensal' ? '—' : money(baseC * 12 - eq * 12);
+    document.getElementById('r-year').textContent = mod === 'antecipado' ? money(eq * 12) : '—';
+    document.getElementById('r-note').textContent = 'Simulação comercial. Valores propostos; condições finais na proposta. Implantação à parte: a partir de R$ 1.490 (Essential) e R$ 3.490 (Professional).';
+    document.getElementById('calc-cta').textContent = 'Usar esta simulação no pedido de demonstração';
+  }
+  var calcTimer;
+  [cColab, cUnits, cAI].forEach(function(el){
+    el.addEventListener('input', function(){ calc(); clearTimeout(calcTimer); calcTimer = setTimeout(function(){ track('calculator_interaction', { field: el.id }); }, 600); });
+  });
+  cMod.addEventListener('change', function(){ setBilling(cMod.value, 'calculadora'); track('calculator_interaction', { field: 'c-mod' }); });
+  document.getElementById('calc-form').addEventListener('submit', function(e){ e.preventDefault(); });
+
+  /* ---------- CTAs que preenchem o formulário ---------- */
+  var fInt = document.getElementById('f-int'), fColab = document.getElementById('f-colab'), fUnits = document.getElementById('f-units');
+  function setInterest(v){ for (var i = 0; i < fInt.options.length; i++) if (fInt.options[i].text === v) { fInt.selectedIndex = i; return; } }
+  document.querySelectorAll('[data-plan]').forEach(function(a){
+    a.addEventListener('click', function(){
+      setInterest(a.dataset.plan);
+      track('select_plan', { plan: a.dataset.plan, period: billing });
+      if (a.hasAttribute('data-enterprise')) track('enterprise_interest', { source: 'cta' });
+    });
+  });
+  document.querySelectorAll('[data-cta="demo"]').forEach(function(a){
+    a.addEventListener('click', function(){ track('click_demo', { location: a.closest('section, header') ? (a.closest('section, header').id || 'header') : 'page' }); });
+  });
+  document.getElementById('calc-cta').addEventListener('click', function(){
+    if (!lastCalc) return;
+    fColab.value = lastCalc.colab; fUnits.value = lastCalc.units; setInterest(lastCalc.plan);
+    track('click_demo', { location: 'calculadora', plan: lastCalc.plan });
+  });
+
+  /* ---------- Avisos de links pendentes ---------- */
+  var toast = document.getElementById('pendente'), toastTxt = document.getElementById('pendente-txt'), toastTimer;
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[href="#pendente"]');
+    if (!a) return;
+    e.preventDefault();
+    toastTxt.textContent = (a.dataset.pendente || 'Esta página') + ': disponível em breve.';
+    toast.hidden = false;
+    clearTimeout(toastTimer); toastTimer = setTimeout(function(){ toast.hidden = true; }, 5000);
+  });
+  document.getElementById('pendente-x').addEventListener('click', function(){ toast.hidden = true; });
+
+  /* ---------- Formulário de demonstração ---------- */
+  var form = document.getElementById('lead-form'), status = document.getElementById('form-status'), started = false;
+  form.addEventListener('focusin', function(){ if (!started) { started = true; track('form_start'); } });
+
+  function handleLeadSubmit(e){
+    e.preventDefault();
+    status.className = 'form-status';
+    var fields = form.querySelectorAll('input, select');
+    var firstBad = null;
+    fields.forEach(function(el){
+      var ok = el.checkValidity();
+      if ((el.id === 'f-colab' || el.id === 'f-units') && el.value !== '') ok = ok && /^\d+$/.test(el.value) && parseInt(el.value, 10) >= 1;
+      if (el.type !== 'checkbox') el.setAttribute('aria-invalid', String(!ok));
+      if (!ok && !firstBad) firstBad = el;
+    });
+    if (firstBad){
+      status.className = 'form-status bad';
+      status.textContent = 'Confira os campos destacados. Nome, empresa, e-mail, WhatsApp, colaboradores e unidades são obrigatórios; colaboradores e unidades aceitam números inteiros a partir de 1.';
+      firstBad.focus();
+      return;
+    }
+    var data = {};
+    new FormData(form).forEach(function(v, k){ data[k] = v; });
+    data.marketing = document.getElementById('f-mkt').checked;
+    data.modalidade = billing;
+
+    /* Envio por WhatsApp: abre a conversa com a equipe com a mensagem já preenchida.
+       Nada é enviado a servidor nenhum; quem manda é a própria pessoa, no WhatsApp dela. */
+    var WHATSAPP_NUMERO = '5541991028683'; /* só dígitos, com 55 e DDD. Ex.: 5511999999999 */
+    var linhas = [
+      'Olá! Quero conhecer a Onvior.',
+      'Nome: ' + data.nome,
+      'Empresa: ' + data.empresa,
+      data.cargo ? 'Cargo: ' + data.cargo : '',
+      data.segmento ? 'Segmento: ' + data.segmento : '',
+      'Colaboradores: ' + data.colaboradores + ' | Unidades: ' + data.unidades,
+      data.interesse ? 'Interesse: ' + data.interesse : '',
+      data.necessidade ? 'Necessidade: ' + data.necessidade : '',
+      'E-mail: ' + data.email,
+      'WhatsApp: ' + data.whatsapp
+    ].filter(Boolean);
+    if (!/^\d{12,13}$/.test(WHATSAPP_NUMERO)) {
+      status.className = 'form-status bad';
+      status.textContent = 'O atendimento por WhatsApp está sendo configurado. Tente novamente em instantes.';
+      return;
+    }
+    var url = 'https://wa.me/' + WHATSAPP_NUMERO + '?text=' + encodeURIComponent(linhas.join(String.fromCharCode(10)));
+    track('generate_lead');
+    status.className = 'form-status ok';
+    status.textContent = 'Abrimos o WhatsApp com o seu pedido já escrito. É só tocar em enviar. Se não abriu, toque aqui: ';
+    var link = document.createElement('a'); link.href = url; link.target = '_blank'; link.rel = 'noopener'; link.textContent = 'abrir o WhatsApp';
+    status.appendChild(link);
+    window.open(url, '_blank', 'noopener');
+  }
+  form.addEventListener('submit', handleLeadSubmit);
+
+  renderPlans(); calc();
+})();
+</script>
+</body>
+</html>
