@@ -14,7 +14,7 @@ Pequenas, médias e grandes empresas que precisam organizar processos, integrar 
 - Inteligência artificial (Onvior Intelligence), nos planos Professional e Enterprise: assistente que responde com base nos documentos, rascunhos de documentos e perguntas de prova. Usa modelos de terceiros (OpenAI, Anthropic ou Google Gemini); a Onvior não tem modelo próprio. As respostas podem conter erros e devem ser conferidas.
 - Indicadores (Onvior Insights): relatórios de progresso, indicadores de conclusão e alertas internos de prazos e pendências.
 - Desenvolvimento de pessoas, em todos os planos: matriz de competências, avaliação de desempenho, feedbacks e Plano de Desenvolvimento Individual (PDI).
-- Perfil comportamental Onvior, opcional: resultado só depois da devolutiva de uma psicóloga responsável. Não é diagnóstico psicológico e não serve para contratar, promover ou desligar.
+- Mapeamento de preferências comportamentais, opcional: resultado só depois da devolutiva de uma psicóloga responsável. Não é diagnóstico psicológico e não serve para contratar, promover ou desligar.
 - Ambiente próprio e isolado por empresa. Acesso pelo navegador, sem instalar aplicativo.
 
 A Onvior não substitui folha de pagamento nem ERP.
