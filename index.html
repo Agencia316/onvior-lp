@@ -413,7 +413,7 @@ input[aria-invalid="true"]{border-color:#B3261E}
 /* Rodapé */
 .footer{background:var(--forest);color:var(--on-dark-muted);padding-block:64px 40px;font-size:.9375rem}
 .foot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}
-.footer h4{color:var(--white);font-size:.875rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:14px}
+.footer h3{color:var(--white);font-size:.875rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:14px}
 .footer li{margin-bottom:10px}
 .footer a{text-decoration:none;color:var(--on-dark)}
 .footer a:hover{color:var(--growth);text-decoration:underline}
@@ -426,6 +426,237 @@ input[aria-invalid="true"]{border-color:#B3261E}
   .js .rise.in{transform:none}
 }
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://onvior.com.br/#organization",
+   "name": "Onvior",
+   "url": "https://onvior.com.br/",
+   "logo": "https://onvior.com.br/assets/icone-onvior-512.png",
+   "slogan": "Pessoas preparadas. Empresas melhores.",
+   "description": "Organize processos, integre funcionários, crie treinamentos e desenvolva equipes com a Onvior."
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://onvior.com.br/#website",
+   "url": "https://onvior.com.br/",
+   "name": "Onvior",
+   "inLanguage": "pt-BR",
+   "publisher": {
+    "@id": "https://onvior.com.br/#organization"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://onvior.com.br/#software",
+   "name": "Onvior",
+   "url": "https://onvior.com.br/",
+   "description": "Uma plataforma de gestão do conhecimento, treinamento e desenvolvimento corporativo. Ela conecta documentos, aprendizagem, pessoas e inteligência artificial.",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Web",
+   "inLanguage": "pt-BR",
+   "publisher": {
+    "@id": "https://onvior.com.br/#organization"
+   },
+   "featureList": [
+    "Base de conhecimento com histórico de versões e leitura obrigatória",
+    "Treinamentos com vídeo acompanhado, prova, nota de corte, retreinamento e certificado",
+    "Cadastro e histórico de colaboradores",
+    "Competências, avaliações de desempenho, feedbacks e PDI",
+    "Relatórios de progresso e indicadores de conclusão",
+    "Assistente de IA baseado nos documentos, nos planos Professional e Enterprise"
+   ],
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Essential",
+     "url": "https://onvior.com.br/#planos",
+     "description": "Contratação mensal, 10 colaboradores e 1 unidade. Valores de referência; condições finais na proposta. Implantação à parte, sob consulta.",
+     "price": "497.00",
+     "priceCurrency": "BRL",
+     "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "497.00",
+      "priceCurrency": "BRL",
+      "unitCode": "MON",
+      "unitText": "mês"
+     }
+    },
+    {
+     "@type": "Offer",
+     "name": "Professional",
+     "url": "https://onvior.com.br/#planos",
+     "description": "Contratação mensal, 50 colaboradores e 3 unidades, com inteligência artificial. Valores de referência; condições finais na proposta. Implantação à parte, sob consulta.",
+     "price": "997.00",
+     "priceCurrency": "BRL",
+     "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "997.00",
+      "priceCurrency": "BRL",
+      "unitCode": "MON",
+      "unitText": "mês"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://onvior.com.br/#faq",
+   "url": "https://onvior.com.br/#faq",
+   "inLanguage": "pt-BR",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "O que é a Onvior?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Uma plataforma de gestão do conhecimento, treinamento e desenvolvimento corporativo. Ela conecta documentos, aprendizagem, pessoas e inteligência artificial."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "A Onvior é um LMS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Além da gestão de aprendizagem, tem gestão do conhecimento e ferramentas de acompanhamento das equipes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Para quais empresas é indicada?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pequenas, médias e grandes empresas que precisam organizar processos, integrar funcionários e capacitar equipes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Posso contratar com poucos funcionários?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. O Essential inclui 10 colaboradores e 1 unidade."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "E se minha equipe passar do limite do plano?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A capacidade é ampliada na proposta comercial. Use o simulador para ter uma referência; as condições finais ficam na proposta."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como funciona o Enterprise?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nossa equipe dimensiona a operação e apresenta uma proposta personalizada. Não divulgamos preço do Enterprise."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Cada empresa tem um ambiente separado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Cada empresa tem um espaço próprio, isolado das demais, com nome e endereço de entrada próprios."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Existem conteúdos prontos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Há modelos prontos de documentos para começar. O foco é estruturar o conhecimento da sua empresa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Posso usar meus vídeos e documentos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Você importa Word e PDF. Nos treinamentos, use vídeos do YouTube ou arquivos .mp4. Os documentos também aceitam vídeos incorporados."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Posso criar provas e certificados?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Há provas com nota de corte, retreinamento e certificados conforme os requisitos que você definir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Os módulos de desenvolvimento estão em todos os planos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Matriz de competências, avaliações de desempenho, feedbacks e PDI estão no Essential, no Professional e no Enterprise."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como funciona a IA?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nos planos Professional e Enterprise. Funciona com OpenAI, Anthropic ou Google Gemini. Com chave própria da empresa, o consumo é cobrado pelo provedor. Revise sempre o conteúdo gerado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Preciso instalar um aplicativo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. O acesso é pelo navegador do celular, do tablet ou do computador."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Posso contratar mensal ou anualmente?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Há contratação mensal e anual. Os valores da página são de referência; as condições finais ficam na proposta."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "A implantação está inclusa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. É um valor único, à parte da mensalidade, informado sob consulta conforme o escopo. No Enterprise, é definida na proposta."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Substitui folha de pagamento ou ERP?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. A Onvior complementa esses sistemas com conhecimento, aprendizagem e desenvolvimento de pessoas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Posso solicitar integrações?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Viabilidade, escopo e condições são avaliados caso a caso."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como conhecer a plataforma?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Solicite uma demonstração. Vamos entender sua operação e mostrar os recursos adequados à sua empresa."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -469,12 +700,12 @@ input[aria-invalid="true"]{border-color:#B3261E}
         <li>Acesso pelo navegador</li>
       </ul>
     </div>
-    <div class="hero-visual rise">
+    <div class="hero-visual rise" data-nosnippet>
       <div class="mock" role="img" aria-label="Painel demonstrativo da Onvior com dados fictícios: 128 colaboradores, 92% de conclusão, 24 treinamentos e 89% de aprovação; trilhas Integração 94%, Atendimento 76% e Procedimentos 85%.">
         <div class="mock-bar" aria-hidden="true"><i></i><i></i><i></i><span class="addr">/c/empresa-exemplo</span><span class="mock-demo">Dados ilustrativos</span></div>
         <div class="dash" aria-hidden="true">
           <div class="dash-side">
-            <span class="logo"><img src="assets/logo-onvior-claro.png" alt="Onvior" width="120" height="25"></span>
+            <span class="logo"><img src="assets/logo-onvior-claro.png" alt="" width="120" height="25"></span>
             <span class="on">Painel</span><span>Documentos</span><span>Treinamentos</span><span>Pessoas</span><span>Desenvolvimento</span><span>Assistente</span><span>Relatórios</span>
           </div>
           <div class="dash-main">
@@ -783,15 +1014,15 @@ input[aria-invalid="true"]{border-color:#B3261E}
       <h3>Preserve o conhecimento e prepare a operação para crescer.</h3>
       <ul class="checks"><li>Processos padronizados</li><li>Conhecimento que fica na empresa</li><li>Visão da capacitação das equipes</li></ul>
     </div>
-    <div class="panel" role="tabpanel" id="pan-rh" aria-labelledby="tab-rh" tabindex="0" hidden>
+    <div class="panel" role="tabpanel" id="pan-rh" aria-labelledby="tab-rh" tabindex="0">
       <h3>Organize a jornada de aprendizagem dos colaboradores.</h3>
       <ul class="checks"><li>Integração estruturada</li><li>Treinamentos obrigatórios com prazo</li><li>Cargos, setores e unidades organizados</li><li>Ciclos de avaliação, feedbacks e PDI</li></ul>
     </div>
-    <div class="panel" role="tabpanel" id="pan-ges" aria-labelledby="tab-ges" tabindex="0" hidden>
+    <div class="panel" role="tabpanel" id="pan-ges" aria-labelledby="tab-ges" tabindex="0">
       <h3>Lidere com mais informação.</h3>
       <ul class="checks"><li>Progresso individual</li><li>Resultados de provas</li><li>Treinamentos por função</li><li>Pendências, lacunas de competência e planos que pedem atenção</li></ul>
     </div>
-    <div class="panel" role="tabpanel" id="pan-eq" aria-labelledby="tab-eq" tabindex="0" hidden>
+    <div class="panel" role="tabpanel" id="pan-eq" aria-labelledby="tab-eq" tabindex="0">
       <h3>Aprenda com mais autonomia.</h3>
       <ul class="checks"><li>Treinamentos acessíveis pelo navegador</li><li>Consulta de procedimentos</li><li>Progresso visível</li><li>Certificados</li></ul>
     </div>
@@ -806,7 +1037,7 @@ input[aria-invalid="true"]{border-color:#B3261E}
       <h2 class="h2" id="h-pers">Sua empresa. Seu espaço. Sua universidade corporativa.</h2>
       <p class="lead">Cada empresa tem um ambiente próprio, separado das demais, com nome e endereço de entrada próprios. Dentro dele ficam seus conteúdos, cargos e colaboradores.</p>
     </div>
-    <div class="envs" aria-label="Quatro ambientes fictícios">
+    <div class="envs" aria-label="Quatro ambientes fictícios" data-nosnippet>
       <div class="env"><div class="top">Empresa A<small>/c/empresa-a</small></div><div class="body"><span>42 documentos</span><span>8 treinamentos</span><span>3 unidades</span></div></div>
       <div class="env"><div class="top">Empresa B<small>/c/empresa-b</small></div><div class="body"><span>17 documentos</span><span>5 treinamentos</span><span>1 unidade</span></div></div>
       <div class="env"><div class="top">Empresa C<small>/c/empresa-c</small></div><div class="body"><span>63 documentos</span><span>12 treinamentos</span><span>2 unidades</span></div></div>
@@ -1156,11 +1387,11 @@ input[aria-invalid="true"]{border-color:#B3261E}
         <p style="margin-top:12px;color:var(--white);font-weight:600">Onvior — People &amp; Knowledge</p>
         <p style="margin-top:4px">Pessoas preparadas. Empresas melhores.</p>
       </div>
-      <nav aria-label="Plataforma"><h4>Plataforma</h4><ul>
+      <nav aria-label="Plataforma"><h3>Plataforma</h3><ul>
         <li><a href="#knowledge">Knowledge</a></li><li><a href="#academy">Academy</a></li><li><a href="#people">People</a></li><li><a href="#intelligence">Intelligence</a></li><li><a href="#insights">Insights</a></li></ul></nav>
-      <nav aria-label="Soluções"><h4>Soluções</h4><ul>
+      <nav aria-label="Soluções"><h3>Soluções</h3><ul>
         <li><a href="#treinamento">Treinamento corporativo</a></li><li><a href="#onboarding">Onboarding</a></li><li><a href="#desenvolvimento">Desenvolvimento</a></li><li><a href="#solucoes">Segmentos</a></li><li><a href="#enterprise">Enterprise</a></li><li><a href="#planos">Planos</a></li></ul></nav>
-      <nav aria-label="Institucional"><h4>Institucional</h4><ul>
+      <nav aria-label="Institucional"><h3>Institucional</h3><ul>
         <li><a href="#manifesto">Sobre</a></li><li><a href="#contato">Contato</a></li>
         <!-- Entrada do sistema. -->
         <li><a href="https://app.onvior.com.br/" rel="noopener">Entrar</a></li>
@@ -1249,6 +1480,8 @@ input[aria-invalid="true"]{border-color:#B3261E}
       if (n) { e.preventDefault(); selectTab(n, true); }
     });
   });
+
+  selectTab(tabs[0]);
 
   /* ---------- Preços (só Essential e Professional) ---------- */
   var FATOR = { mensal: 1, anual: 0.95, antecipado: 0.90 };
